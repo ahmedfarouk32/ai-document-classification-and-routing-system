@@ -1,0 +1,4 @@
+model,docs,cpu_threads,median_pieces,median_ms,p90_ms,max_ms
+TF-IDF + SVC (T05),40,4,3.0,11.8,33.1,111.3
+BiLSTM + GloVe (T06),40,4,3.0,10.0,44.5,99.3
+DeBERTa-v3-base (T07),40,4,3.0,57.5,487.3,624.5

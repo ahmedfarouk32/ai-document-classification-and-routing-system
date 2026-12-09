@@ -1,0 +1,5 @@
+department,precision,recall,f1,support
+Customer Service,0.7886,0.8117,0.8,308
+Finance,0.7974,0.6559,0.7198,186
+General Administration,0.2,0.75,0.3158,4
+IT & Technical Support,0.8717,0.9167,0.8936,252

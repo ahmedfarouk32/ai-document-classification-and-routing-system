@@ -1,0 +1,1567 @@
+doc_id,source,label,dept,set,predicted,confidence,rule,correct,auto
+12,cfpb,Complaint,Finance,val,Finance,0.9118,model,True,True
+51,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7314,model,True,True
+59,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+75,bitext,Request,Customer Service,val,Customer Service,0.6094,model,True,True
+83,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+95,tickets,Complaint,Customer Service,val,Customer Service,0.6977,model,True,True
+102,cfpb,Complaint,Customer Service,val,Customer Service,0.4626,model,True,False
+112,bitext,Complaint,Customer Service,val,Customer Service,0.832,model,True,True
+114,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+137,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9382,model,True,True
+139,cfpb,Complaint,Finance,val,Finance,0.6274,model,True,True
+169,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+177,cfpb,Complaint,Customer Service,val,Customer Service,0.5925,model,True,True
+187,cfpb,Complaint,Finance,val,Finance,0.6689,model,True,True
+259,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+277,bitext,Complaint,Finance,val,Finance,0.8188,model,True,True
+301,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8749,model,True,True
+322,bitext,Request,Customer Service,val,Customer Service,0.7692,model,True,True
+325,bitext,Request,Finance,val,Finance,0.827,model,True,True
+332,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9682,model,True,True
+338,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+384,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+393,bitext,Complaint,Customer Service,val,Customer Service,0.7945,model,True,True
+409,bitext,Request,Finance,val,Finance,0.8882,model,True,True
+416,bitext,Request,Finance,val,Finance,0.5254,model,True,False
+432,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7609,model,True,True
+443,bitext,Request,Customer Service,val,Customer Service,0.6869,model,True,True
+468,cfpb,Complaint,Finance,val,General Administration,0.4447,model,False,False
+489,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+496,cfpb,Complaint,Finance,val,Finance,0.8965,model,True,True
+501,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6305,model,True,True
+531,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8959,model,True,True
+535,bitext,Complaint,Customer Service,val,Customer Service,0.8037,model,True,True
+548,bitext,Request,Customer Service,val,Customer Service,0.6095,model,True,True
+562,bitext,Request,Finance,val,Finance,0.7609,model,True,True
+565,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9715,model,True,True
+566,bitext,Request,Customer Service,val,Customer Service,0.8797,model,True,True
+609,bitext,Complaint,Finance,val,Finance,0.9434,model,True,True
+624,tickets,Request,Customer Service,val,Customer Service,0.6133,model,True,True
+663,bitext,Complaint,Finance,val,Finance,0.8464,model,True,True
+664,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6366,model,True,True
+665,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+677,bitext,Request,Finance,val,Finance,0.7711,model,True,True
+689,bitext,Request,Customer Service,val,Customer Service,0.6193,model,True,True
+709,bitext,Request,Customer Service,val,Customer Service,0.639,model,True,True
+730,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.5298,model,True,False
+741,tickets,Request,Finance,val,Customer Service,0.4521,model,False,False
+742,bitext,Request,Customer Service,val,Customer Service,0.8988,model,True,True
+781,cfpb,Complaint,Finance,val,Finance,0.7142,model,True,True
+789,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+814,cfpb,Complaint,Finance,val,Finance,0.8625,model,True,True
+852,bitext,Complaint,Customer Service,val,Customer Service,0.6069,model,True,True
+898,cfpb,Complaint,Customer Service,val,Customer Service,0.4425,model,True,False
+925,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7349,model,True,True
+928,cfpb,Complaint,Finance,val,IT & Technical Support,0.5376,model,False,False
+946,cfpb,Complaint,Finance,val,General Administration,0.5372,model,False,False
+951,cfpb,Complaint,Finance,val,Finance,0.5384,model,True,False
+982,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9692,model,True,True
+1014,cfpb,Complaint,Finance,val,Human Resources,1.0,hr_rule,False,True
+1044,bitext,Request,Finance,val,Finance,0.3235,model,True,False
+1059,bitext,Request,Finance,val,Customer Service,0.4893,model,False,False
+1065,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.5858,model,True,True
+1090,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7262,model,True,True
+1094,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1098,cfpb,Complaint,Finance,val,Finance,0.5053,model,True,False
+1113,cfpb,Complaint,Finance,val,Finance,0.6219,model,True,True
+1137,bitext,Request,Customer Service,val,Customer Service,0.5199,model,True,False
+1144,bitext,Request,Customer Service,val,Customer Service,0.9375,model,True,True
+1181,tickets,Request,Finance,val,Finance,0.3782,model,True,False
+1194,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1201,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7359,model,True,True
+1218,cfpb,Complaint,Customer Service,val,Finance,0.3505,model,False,False
+1221,bitext,Request,Customer Service,val,Customer Service,0.8666,model,True,True
+1230,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9469,model,True,True
+1269,cfpb,Complaint,Finance,val,Finance,0.9245,model,True,True
+1279,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8682,model,True,True
+1317,bitext,Complaint,Customer Service,val,Customer Service,0.7564,model,True,True
+1358,cfpb,Complaint,Finance,val,Finance,0.6018,model,True,True
+1379,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1409,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1430,bitext,Request,Finance,val,Finance,0.8933,model,True,True
+1434,tickets,Request,Customer Service,val,Customer Service,0.8359,model,True,True
+1444,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.7132,model,True,True
+1457,tickets,Request,IT & Technical Support,val,Finance,0.533,model,False,False
+1500,tickets,Request,Customer Service,val,Customer Service,0.8348,model,True,True
+1537,tickets,Request,Customer Service,val,Customer Service,0.7076,model,True,True
+1553,bitext,Request,Finance,val,Finance,0.6901,model,True,True
+1572,cfpb,Complaint,Customer Service,val,Finance,1.0,keywords,False,True
+1583,cfpb,Complaint,Finance,val,Finance,0.6186,model,True,True
+1589,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9247,model,True,True
+1643,cfpb,Complaint,Finance,val,Finance,0.5336,model,True,False
+1657,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1687,tickets,Request,Customer Service,val,IT & Technical Support,0.4727,model,False,False
+1734,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1801,cfpb,Complaint,Customer Service,val,Customer Service,0.5958,model,True,True
+1825,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1852,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1877,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9663,model,True,True
+1884,bitext,Complaint,Finance,val,Finance,0.8757,model,True,True
+1908,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.8252,model,True,True
+1918,enron,Request,General Administration,val,General Administration,0.5483,model,True,False
+1921,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7764,model,True,True
+1943,cfpb,Complaint,Finance,val,Finance,0.4692,model,True,False
+1968,cfpb,Complaint,Customer Service,val,General Administration,0.4425,model,False,False
+1974,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+1980,cfpb,Complaint,Finance,val,Finance,0.4995,model,True,False
+1994,bitext,Request,Customer Service,val,Customer Service,0.9475,model,True,True
+1998,bitext,Request,Customer Service,val,Customer Service,0.4547,model,True,False
+2008,bitext,Request,Finance,val,Finance,0.8675,model,True,True
+2054,cfpb,Complaint,Finance,val,Finance,0.5404,model,True,False
+2055,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2067,tickets,Request,Customer Service,val,Customer Service,0.3585,model,True,False
+2077,bitext,Complaint,Customer Service,val,Customer Service,0.7881,model,True,True
+2109,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2140,cfpb,Complaint,Finance,val,Finance,0.49,model,True,False
+2153,bitext,Complaint,Finance,val,Finance,0.9223,model,True,True
+2176,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9395,model,True,True
+2181,cfpb,Complaint,Customer Service,val,Customer Service,0.3832,model,True,False
+2193,cfpb,Complaint,Finance,val,Finance,0.6131,model,True,True
+2199,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.928,model,True,True
+2233,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2237,tickets,Complaint,Customer Service,val,Customer Service,1.0,keywords,True,True
+2248,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2252,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7119,model,True,True
+2277,bitext,Request,Customer Service,val,Customer Service,0.867,model,True,True
+2297,bitext,Complaint,Finance,val,Finance,0.9384,model,True,True
+2313,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9536,model,True,True
+2377,bitext,Request,Customer Service,val,Customer Service,0.6931,model,True,True
+2384,cfpb,Complaint,Finance,val,Finance,0.7363,model,True,True
+2399,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9563,model,True,True
+2413,tickets,Complaint,Finance,val,Finance,0.8337,model,True,True
+2484,tickets,Request,Customer Service,val,IT & Technical Support,0.4173,model,False,False
+2503,bitext,Request,Finance,val,Finance,0.8194,model,True,True
+2555,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2578,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2630,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2638,bitext,Complaint,Customer Service,val,Customer Service,0.8096,model,True,True
+2640,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.5392,model,True,False
+2648,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2664,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7355,model,True,True
+2684,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2686,cfpb,Complaint,Finance,val,Finance,0.6544,model,True,True
+2695,bitext,Request,Customer Service,val,Customer Service,0.6851,model,True,True
+2727,bitext,Complaint,Finance,val,Finance,0.8942,model,True,True
+2735,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+2739,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7631,model,True,True
+2766,bitext,Complaint,Finance,val,Finance,0.5827,model,True,True
+2816,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2843,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8075,model,True,True
+2849,bitext,Request,Finance,val,Finance,0.8472,model,True,True
+2855,bitext,Request,Customer Service,val,Customer Service,0.5179,model,True,False
+2865,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+2869,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+2885,cfpb,Complaint,Customer Service,val,Finance,0.5852,model,False,True
+2898,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7975,model,True,True
+2910,bitext,Request,Finance,val,Finance,0.8662,model,True,True
+2959,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+3020,bitext,Complaint,Customer Service,val,Customer Service,0.7875,model,True,True
+3035,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.8371,model,True,True
+3044,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9466,model,True,True
+3045,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9566,model,True,True
+3074,bitext,Request,Customer Service,val,Customer Service,0.5538,model,True,False
+3077,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9891,model,True,True
+3081,bitext,Request,Customer Service,val,Customer Service,0.5307,model,True,False
+3086,cfpb,Complaint,Finance,val,Customer Service,0.6325,model,False,True
+3161,tickets,Request,Customer Service,val,Customer Service,0.7228,model,True,True
+3171,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9448,model,True,True
+3181,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3191,bitext,Complaint,Customer Service,val,Customer Service,0.567,model,True,False
+3231,cfpb,Complaint,Finance,val,Finance,0.4223,model,True,False
+3260,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3262,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3270,bitext,Request,Customer Service,val,Customer Service,0.9123,model,True,True
+3277,cfpb,Complaint,Finance,val,Finance,0.4692,model,True,False
+3282,bitext,Request,Customer Service,val,Customer Service,0.5769,model,True,True
+3312,bitext,Request,Customer Service,val,Customer Service,0.826,model,True,True
+3447,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.9316,model,True,True
+3463,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3484,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3503,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6296,model,True,True
+3540,bitext,Request,Customer Service,val,General Administration,0.4086,model,False,False
+3570,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3586,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3592,bitext,Request,Customer Service,val,Customer Service,0.8894,model,True,True
+3614,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.7827,model,True,True
+3620,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.5721,model,True,False
+3642,tickets,Request,Customer Service,val,Customer Service,0.6069,model,True,True
+3643,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7721,model,True,True
+3658,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3663,tickets,Complaint,Finance,val,Finance,1.0,keywords,True,True
+3686,bitext,Complaint,Customer Service,val,Customer Service,0.6995,model,True,True
+3701,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3728,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7385,model,True,True
+3761,tickets,Request,Customer Service,val,Customer Service,0.5788,model,True,True
+3763,bitext,Request,Finance,val,Finance,0.8185,model,True,True
+3770,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8784,model,True,True
+3776,bitext,Request,Finance,val,Finance,0.9033,model,True,True
+3799,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7634,model,True,True
+3809,cfpb,Complaint,Finance,val,Customer Service,0.5099,model,False,False
+3860,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3869,cfpb,Complaint,Finance,val,Finance,0.5051,model,True,False
+3904,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.783,model,True,True
+3921,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+3933,bitext,Request,Customer Service,val,Customer Service,0.4909,model,True,False
+3936,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+3951,tickets,Request,Customer Service,val,Customer Service,0.4245,model,True,False
+3966,tickets,Request,Customer Service,val,IT & Technical Support,0.6873,model,False,True
+3985,bitext,Complaint,Finance,val,Finance,0.8746,model,True,True
+4000,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4002,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4029,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.617,model,True,True
+4059,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+4106,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4112,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4114,bitext,Request,Customer Service,val,Customer Service,0.6505,model,True,True
+4139,bitext,Complaint,Finance,val,Finance,0.8189,model,True,True
+4145,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9449,model,True,True
+4153,bitext,Request,Customer Service,val,Customer Service,0.8214,model,True,True
+4195,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.7911,model,True,True
+4205,tickets,Request,Finance,val,Finance,0.3528,model,True,False
+4208,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7667,model,True,True
+4270,cfpb,Complaint,Finance,val,Finance,0.5847,model,True,True
+4301,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9142,model,True,True
+4350,bitext,Request,Finance,val,Finance,0.499,model,True,False
+4359,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4362,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7449,model,True,True
+4379,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8837,model,True,True
+4388,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.936,model,True,True
+4389,cfpb,Complaint,Customer Service,val,Customer Service,0.3675,model,True,False
+4447,bitext,Complaint,Finance,val,Finance,0.8969,model,True,True
+4450,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4467,bitext,Request,Customer Service,val,IT & Technical Support,0.444,model,False,False
+4477,cfpb,Complaint,Finance,val,Customer Service,1.0,keywords,False,True
+4527,bitext,Complaint,Finance,val,Finance,0.8949,model,True,True
+4540,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4548,bitext,Request,Customer Service,val,Customer Service,0.466,model,True,False
+4582,tickets,Complaint,Customer Service,val,IT & Technical Support,0.5828,model,False,True
+4589,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9442,model,True,True
+4616,cfpb,Complaint,Finance,val,Finance,0.9486,model,True,True
+4618,cfpb,Complaint,Finance,val,Finance,0.5155,model,True,False
+4644,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.4965,model,True,False
+4651,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+4659,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+4661,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8732,model,True,True
+4670,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.4945,model,True,False
+4672,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9623,model,True,True
+4716,bitext,Request,Finance,val,Finance,0.8488,model,True,True
+4721,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4725,bitext,Complaint,Customer Service,val,Customer Service,0.4968,model,True,False
+4735,bitext,Request,Customer Service,val,Customer Service,0.6765,model,True,True
+4773,tickets,Complaint,Finance,val,Finance,1.0,keywords,True,True
+4824,bitext,Request,Customer Service,val,Finance,0.3597,model,False,False
+4825,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6184,model,True,True
+4841,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+4864,bitext,Request,Finance,val,Finance,0.3693,model,True,False
+4899,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6267,model,True,True
+4926,tickets,Request,Customer Service,val,Customer Service,0.7872,model,True,True
+4936,cfpb,Complaint,Finance,val,Finance,0.5037,model,True,False
+4938,cfpb,Complaint,Finance,val,Finance,0.3374,model,True,False
+4959,cfpb,Complaint,Customer Service,val,Customer Service,0.6031,model,True,True
+4984,bitext,Request,Customer Service,val,Customer Service,0.6703,model,True,True
+4993,cfpb,Complaint,Finance,val,Finance,0.4147,model,True,False
+5011,cfpb,Complaint,Customer Service,val,Customer Service,0.5168,model,True,False
+5033,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+5085,cfpb,Complaint,Finance,val,Finance,0.4019,model,True,False
+5104,bitext,Request,Finance,val,Finance,0.7163,model,True,True
+5122,cfpb,Complaint,Finance,val,Customer Service,0.463,model,False,False
+5128,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5144,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7143,model,True,True
+5163,tickets,Request,Finance,val,Finance,0.5085,model,True,False
+5176,bitext,Request,Finance,val,Customer Service,0.4655,model,False,False
+5183,cfpb,Complaint,Customer Service,val,Finance,0.3961,model,False,False
+5201,bitext,Request,Customer Service,val,Customer Service,0.9548,model,True,True
+5217,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+5234,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7742,model,True,True
+5262,bitext,Request,Finance,val,Finance,0.7335,model,True,True
+5272,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5284,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.4702,model,True,False
+5290,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8603,model,True,True
+5307,tickets,Complaint,Customer Service,val,Customer Service,0.4896,model,True,False
+5326,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.5692,model,True,False
+5344,tickets,Complaint,Customer Service,val,Customer Service,1.0,keywords,True,True
+5345,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8728,model,True,True
+5348,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5350,cfpb,Complaint,Customer Service,val,Finance,0.3724,model,False,False
+5399,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5422,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7205,model,True,True
+5423,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+5440,bitext,Request,Finance,val,Finance,0.7877,model,True,True
+5444,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5459,cfpb,Complaint,Finance,val,Customer Service,0.5657,model,False,False
+5460,enron,Request,General Administration,val,General Administration,0.6327,model,True,True
+5464,bitext,Complaint,IT & Technical Support,val,Finance,0.4818,model,False,False
+5466,bitext,Request,Finance,val,Finance,0.7536,model,True,True
+5496,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+5503,bitext,Request,Customer Service,val,Customer Service,0.525,model,True,False
+5507,bitext,Complaint,Customer Service,val,Customer Service,0.7418,model,True,True
+5529,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8496,model,True,True
+5566,bitext,Request,Customer Service,val,Customer Service,0.7455,model,True,True
+5568,cfpb,Complaint,Customer Service,val,Customer Service,0.5711,model,True,False
+5578,bitext,Request,Customer Service,val,Customer Service,0.8596,model,True,True
+5590,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5595,cfpb,Complaint,Customer Service,val,Customer Service,0.5886,model,True,True
+5600,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9689,model,True,True
+5623,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8385,model,True,True
+5639,bitext,Request,Customer Service,val,Customer Service,0.5565,model,True,False
+5640,tickets,Complaint,Customer Service,val,Customer Service,0.8406,model,True,True
+5652,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5658,tickets,Request,Finance,val,Customer Service,0.4266,model,False,False
+5672,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5698,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6331,model,True,True
+5702,bitext,Complaint,Customer Service,val,Customer Service,0.8309,model,True,True
+5725,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5760,bitext,Request,Finance,val,Finance,0.4369,model,True,False
+5790,tickets,Request,Customer Service,val,Customer Service,0.402,model,True,False
+5796,bitext,Request,Finance,val,Finance,0.5165,model,True,False
+5814,bitext,Request,Finance,val,Finance,0.9294,model,True,True
+5826,bitext,Request,Customer Service,val,Customer Service,0.7758,model,True,True
+5828,tickets,Request,Finance,val,Finance,0.4828,model,True,False
+5852,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5873,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+5915,cfpb,Complaint,Customer Service,val,Customer Service,0.4101,model,True,False
+5920,bitext,Request,Customer Service,val,Customer Service,0.4045,model,True,False
+5928,bitext,Request,Customer Service,val,Customer Service,0.8924,model,True,True
+5929,bitext,Request,Customer Service,val,Customer Service,0.797,model,True,True
+5936,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7645,model,True,True
+5960,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6843,model,True,True
+5970,tickets,Request,Finance,val,Finance,0.487,model,True,False
+6035,bitext,Request,Customer Service,val,Customer Service,0.8994,model,True,True
+6072,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.4928,model,True,False
+6090,cfpb,Complaint,Finance,val,Finance,0.5446,model,True,False
+6102,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6434,model,True,True
+6106,cfpb,Complaint,Finance,val,Finance,0.5222,model,True,False
+6140,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.4167,model,True,False
+6174,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6183,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+6252,bitext,Request,Customer Service,val,Customer Service,0.6443,model,True,True
+6271,bitext,Complaint,Customer Service,val,Customer Service,0.8507,model,True,True
+6297,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7048,model,True,True
+6323,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6339,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7272,model,True,True
+6341,bitext,Request,Finance,val,Finance,0.5884,model,True,True
+6345,bitext,Request,Customer Service,val,Customer Service,0.4988,model,True,False
+6348,cfpb,Complaint,Finance,val,Finance,0.5631,model,True,False
+6354,tickets,Complaint,Finance,val,Finance,1.0,keywords,True,True
+6366,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8531,model,True,True
+6379,bitext,Request,Finance,val,Finance,0.4081,model,True,False
+6394,cfpb,Complaint,Finance,val,Customer Service,0.5725,model,False,False
+6407,bitext,Complaint,Finance,val,IT & Technical Support,0.7437,model,False,True
+6427,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8191,model,True,True
+6435,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6469,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6470,bitext,Request,Finance,val,Finance,0.8514,model,True,True
+6479,bitext,Request,Customer Service,val,Customer Service,0.8099,model,True,True
+6482,cfpb,Complaint,Customer Service,val,Finance,0.361,model,False,False
+6484,bitext,Request,Customer Service,val,Customer Service,0.4995,model,True,False
+6485,cfpb,Complaint,Finance,val,Finance,0.6092,model,True,True
+6511,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.3987,model,True,False
+6572,cfpb,Complaint,Finance,val,General Administration,0.5279,model,False,False
+6596,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8243,model,True,True
+6619,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8557,model,True,True
+6659,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6660,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+6712,bitext,Request,Customer Service,val,Customer Service,0.4888,model,True,False
+6736,tickets,Request,Finance,val,IT & Technical Support,0.5285,model,False,False
+6756,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6774,bitext,Request,Finance,val,Finance,0.8174,model,True,True
+6801,cfpb,Complaint,Finance,val,Finance,0.4736,model,True,False
+6809,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8831,model,True,True
+6837,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+6850,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.9123,model,True,True
+6885,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8102,model,True,True
+6889,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+6927,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+6938,bitext,Request,Customer Service,val,Customer Service,0.6411,model,True,True
+6997,tickets,Request,Customer Service,val,Customer Service,0.7381,model,True,True
+7030,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.4805,model,True,False
+7062,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+7065,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8143,model,True,True
+7109,cfpb,Complaint,Finance,val,Finance,0.8372,model,True,True
+7146,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9518,model,True,True
+7171,tickets,Complaint,Customer Service,val,Customer Service,1.0,keywords,True,True
+7197,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8865,model,True,True
+7214,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7242,bitext,Request,Customer Service,val,Customer Service,0.8348,model,True,True
+7252,bitext,Request,Customer Service,val,Customer Service,0.6682,model,True,True
+7260,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.6022,model,True,True
+7340,bitext,Complaint,Finance,val,Finance,0.8931,model,True,True
+7363,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.826,model,True,True
+7419,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7428,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+7458,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7473,cfpb,Complaint,Finance,val,Finance,0.4857,model,True,False
+7498,cfpb,Complaint,Finance,val,Finance,0.5441,model,True,False
+7500,cfpb,Complaint,Finance,val,Finance,0.7267,model,True,True
+7501,cfpb,Complaint,Finance,val,Finance,0.5162,model,True,False
+7569,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.5762,model,True,True
+7583,bitext,Complaint,Customer Service,val,Customer Service,0.8244,model,True,True
+7611,cfpb,Complaint,Finance,val,Finance,0.9112,model,True,True
+7612,tickets,Request,Customer Service,val,Customer Service,0.5551,model,True,False
+7628,tickets,Complaint,Customer Service,val,IT & Technical Support,1.0,keywords,False,True
+7632,cfpb,Complaint,Finance,val,Finance,0.9125,model,True,True
+7650,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7668,bitext,Request,Customer Service,val,Customer Service,0.845,model,True,True
+7682,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.6944,model,True,True
+7687,bitext,Complaint,Customer Service,val,Customer Service,0.7174,model,True,True
+7702,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9581,model,True,True
+7722,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9714,model,True,True
+7729,tickets,Request,Customer Service,val,Customer Service,0.5096,model,True,False
+7733,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7767,cfpb,Complaint,Customer Service,val,Finance,0.4012,model,False,False
+7770,cfpb,Complaint,Customer Service,val,General Administration,0.3699,model,False,False
+7794,bitext,Request,Finance,val,Finance,0.4842,model,True,False
+7818,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7837,bitext,Request,Finance,val,Finance,0.9068,model,True,True
+7902,cfpb,Complaint,Customer Service,val,Customer Service,0.4429,model,True,False
+7934,tickets,Complaint,IT & Technical Support,val,General Administration,0.7519,model,False,True
+7959,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8916,model,True,True
+7961,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9254,model,True,True
+7963,cfpb,Complaint,Finance,val,Finance,0.4939,model,True,False
+7977,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+7994,cfpb,Complaint,Finance,val,Finance,0.5564,model,True,False
+8010,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8014,bitext,Request,Finance,val,Finance,0.5423,model,True,False
+8039,bitext,Request,Finance,val,Finance,0.8737,model,True,True
+8042,bitext,Request,Customer Service,val,Customer Service,0.6182,model,True,True
+8098,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8378,model,True,True
+8112,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8116,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9593,model,True,True
+8123,bitext,Request,Finance,val,Finance,0.9069,model,True,True
+8127,tickets,Request,Finance,val,Finance,1.0,keywords,True,True
+8149,bitext,Request,Finance,val,Finance,0.9252,model,True,True
+8181,bitext,Request,Customer Service,val,Customer Service,0.4299,model,True,False
+8210,cfpb,Complaint,Finance,val,Finance,0.6172,model,True,True
+8226,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8246,cfpb,Complaint,Customer Service,val,Customer Service,0.4175,model,True,False
+8339,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.5865,model,True,True
+8357,tickets,Request,Customer Service,val,Customer Service,0.8148,model,True,True
+8366,tickets,Complaint,Customer Service,val,Customer Service,0.5406,model,True,False
+8383,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+8427,cfpb,Complaint,Customer Service,val,Customer Service,0.5302,model,True,False
+8434,tickets,Request,Customer Service,val,IT & Technical Support,0.6106,model,False,True
+8453,bitext,Request,Customer Service,val,Customer Service,0.5664,model,True,False
+8455,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8476,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8518,bitext,Request,Customer Service,val,Customer Service,0.8898,model,True,True
+8546,cfpb,Complaint,Customer Service,val,Customer Service,0.6093,model,True,True
+8603,bitext,Complaint,Finance,val,IT & Technical Support,0.6043,model,False,True
+8625,bitext,Request,Finance,val,Finance,0.9313,model,True,True
+8628,cfpb,Complaint,Finance,val,Finance,0.4109,model,True,False
+8665,bitext,Request,Customer Service,val,Customer Service,0.9002,model,True,True
+8673,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8683,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8687,cfpb,Complaint,Finance,val,Finance,0.4463,model,True,False
+8715,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8727,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+8728,cfpb,Complaint,Customer Service,val,Customer Service,0.5877,model,True,True
+8753,bitext,Complaint,Finance,val,Finance,0.9346,model,True,True
+8758,cfpb,Complaint,Finance,val,Finance,0.6199,model,True,True
+8768,tickets,Request,IT & Technical Support,val,Customer Service,0.6474,model,False,True
+8786,tickets,Request,Customer Service,val,Customer Service,0.6494,model,True,True
+8796,bitext,Request,Customer Service,val,Customer Service,0.51,model,True,False
+8843,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8864,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+8891,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.7976,model,True,True
+8937,bitext,Request,Customer Service,val,Customer Service,0.5464,model,True,False
+8945,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7722,model,True,True
+8963,cfpb,Complaint,Finance,val,Finance,0.8291,model,True,True
+8967,bitext,Complaint,Finance,val,Finance,0.9608,model,True,True
+8989,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8034,model,True,True
+8991,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.7473,model,True,True
+9051,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9059,bitext,Complaint,Customer Service,val,Customer Service,0.7677,model,True,True
+9068,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9813,model,True,True
+9079,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8983,model,True,True
+9131,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.5211,model,True,False
+9144,tickets,Request,IT & Technical Support,val,General Administration,0.4807,model,False,False
+9178,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.514,model,True,False
+9185,tickets,Request,Finance,val,Finance,0.661,model,True,True
+9192,bitext,Request,Customer Service,val,Customer Service,0.8814,model,True,True
+9199,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9614,model,True,True
+9200,bitext,Request,Customer Service,val,Customer Service,0.5337,model,True,False
+9226,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9228,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9254,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9260,tickets,Request,Customer Service,val,Customer Service,0.6441,model,True,True
+9281,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9619,model,True,True
+9310,tickets,Request,Customer Service,val,Customer Service,0.7528,model,True,True
+9317,cfpb,Complaint,Finance,val,Finance,0.8634,model,True,True
+9322,cfpb,Complaint,Customer Service,val,Customer Service,0.4666,model,True,False
+9327,cfpb,Complaint,Finance,val,Finance,0.76,model,True,True
+9336,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9378,bitext,Request,Customer Service,val,Customer Service,0.6707,model,True,True
+9388,cfpb,Complaint,Finance,val,Finance,0.6207,model,True,True
+9452,cfpb,Complaint,Customer Service,val,Customer Service,0.5166,model,True,False
+9527,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8931,model,True,True
+9540,cfpb,Complaint,Finance,val,Finance,0.8359,model,True,True
+9556,tickets,Complaint,IT & Technical Support,val,Human Resources,1.0,hr_rule,False,True
+9630,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9714,bitext,Request,Customer Service,val,Customer Service,0.5751,model,True,True
+9717,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+9774,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+9786,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.7786,model,True,True
+9788,bitext,Request,Customer Service,val,Customer Service,0.913,model,True,True
+9812,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9813,bitext,Complaint,Customer Service,val,Customer Service,0.7941,model,True,True
+9814,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9821,bitext,Request,Finance,val,Finance,0.7991,model,True,True
+9837,bitext,Complaint,Finance,val,Finance,0.8528,model,True,True
+9840,cfpb,Complaint,Finance,val,Finance,0.3453,model,True,False
+9880,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9882,cfpb,Complaint,Finance,val,Finance,0.6359,model,True,True
+9892,bitext,Request,Customer Service,val,Customer Service,0.5724,model,True,False
+9916,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.8185,model,True,True
+9917,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+9930,cfpb,Complaint,Customer Service,val,Finance,0.7216,model,False,True
+9945,tickets,Request,Customer Service,val,Customer Service,0.6754,model,True,True
+9951,tickets,Request,Customer Service,val,Customer Service,0.8313,model,True,True
+9955,bitext,Request,Customer Service,val,Customer Service,0.7325,model,True,True
+10028,bitext,Request,Customer Service,val,Customer Service,0.8914,model,True,True
+10051,bitext,Request,Customer Service,val,Customer Service,0.5237,model,True,False
+10063,cfpb,Complaint,Customer Service,val,Finance,0.8683,model,False,True
+10064,cfpb,Complaint,Customer Service,val,Finance,0.3122,model,False,False
+10101,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10103,cfpb,Complaint,Customer Service,val,Customer Service,0.5251,model,True,False
+10112,bitext,Request,Finance,val,Finance,0.7797,model,True,True
+10163,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10189,cfpb,Complaint,Finance,val,Finance,0.6971,model,True,True
+10251,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9652,model,True,True
+10277,cfpb,Complaint,Finance,val,Finance,0.6304,model,True,True
+10282,bitext,Request,Customer Service,val,General Administration,0.5932,model,False,True
+10285,bitext,Complaint,Finance,val,Finance,0.9465,model,True,True
+10286,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10289,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.5222,model,True,False
+10300,bitext,Request,Customer Service,val,Customer Service,0.629,model,True,True
+10333,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7308,model,True,True
+10374,bitext,Complaint,Customer Service,val,Customer Service,0.8668,model,True,True
+10384,bitext,Request,Customer Service,val,Customer Service,0.8548,model,True,True
+10388,tickets,Complaint,Customer Service,val,Customer Service,1.0,keywords,True,True
+10398,bitext,Request,Customer Service,val,Customer Service,0.9621,model,True,True
+10407,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10411,cfpb,Complaint,Finance,val,Finance,0.6337,model,True,True
+10427,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.931,model,True,True
+10462,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10465,bitext,Complaint,Finance,val,Finance,0.902,model,True,True
+10499,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10514,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10515,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10518,cfpb,Complaint,Finance,val,Finance,0.6729,model,True,True
+10524,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10536,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+10556,cfpb,Complaint,Customer Service,val,Customer Service,0.6111,model,True,True
+10579,bitext,Complaint,Customer Service,val,Customer Service,0.708,model,True,True
+10593,tickets,Request,Customer Service,val,Customer Service,0.6525,model,True,True
+10636,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10655,bitext,Request,Customer Service,val,Customer Service,0.6106,model,True,True
+10665,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9094,model,True,True
+10705,bitext,Request,Customer Service,val,Customer Service,0.9332,model,True,True
+10710,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9212,model,True,True
+10717,tickets,Complaint,Finance,val,IT & Technical Support,0.6114,model,False,True
+10727,tickets,Request,Customer Service,val,Customer Service,0.8235,model,True,True
+10730,cfpb,Complaint,Customer Service,val,Customer Service,0.541,model,True,False
+10767,cfpb,Complaint,Finance,val,Customer Service,0.3787,model,False,False
+10776,tickets,Complaint,Finance,val,Finance,0.82,model,True,True
+10790,bitext,Complaint,Customer Service,val,Customer Service,0.554,model,True,False
+10823,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.745,model,True,True
+10838,bitext,Request,Finance,val,Finance,0.865,model,True,True
+10894,bitext,Request,Customer Service,val,Customer Service,0.5751,model,True,True
+10896,cfpb,Complaint,Customer Service,val,Customer Service,0.5803,model,True,True
+10902,cfpb,Complaint,Finance,val,Finance,0.3701,model,True,False
+10907,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+10910,cfpb,Complaint,Finance,val,Finance,0.5657,model,True,False
+10947,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6387,model,True,True
+10994,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+11007,cfpb,Complaint,Finance,val,Finance,0.5376,model,True,False
+11014,bitext,Complaint,Customer Service,val,Customer Service,0.7785,model,True,True
+11097,bitext,Request,Finance,val,Finance,0.9041,model,True,True
+11181,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9428,model,True,True
+11204,cfpb,Complaint,Finance,val,Finance,0.4916,model,True,False
+11234,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.4848,model,True,False
+11272,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+11298,tickets,Request,Customer Service,val,Customer Service,0.6706,model,True,True
+11313,bitext,Complaint,Finance,val,Finance,0.936,model,True,True
+11352,tickets,Request,Customer Service,val,Customer Service,0.6362,model,True,True
+11383,tickets,Request,Customer Service,val,Customer Service,1.0,keywords,True,True
+11410,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+11430,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+11460,bitext,Request,Finance,val,Finance,0.9537,model,True,True
+11468,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9735,model,True,True
+11573,bitext,Request,Customer Service,val,Customer Service,0.9669,model,True,True
+11583,tickets,Request,Finance,val,Finance,0.479,model,True,False
+11597,bitext,Request,Customer Service,val,Customer Service,0.8127,model,True,True
+11598,bitext,Request,Customer Service,val,Customer Service,0.6979,model,True,True
+11617,bitext,Request,Finance,val,Finance,0.8511,model,True,True
+11645,bitext,Request,Customer Service,val,Customer Service,0.5773,model,True,True
+11703,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+11714,cfpb,Complaint,Finance,val,Finance,0.5462,model,True,False
+11863,bitext,Complaint,Finance,val,Finance,0.8261,model,True,True
+11937,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7144,model,True,True
+11980,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12081,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6708,model,True,True
+12094,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9489,model,True,True
+12126,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+12131,cfpb,Complaint,Finance,val,Finance,0.6528,model,True,True
+12146,bitext,Request,Finance,val,Finance,0.9283,model,True,True
+12162,cfpb,Complaint,Finance,val,Finance,0.4333,model,True,False
+12179,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6992,model,True,True
+12187,tickets,Request,Customer Service,val,Customer Service,0.7313,model,True,True
+12198,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12207,bitext,Request,Customer Service,val,Customer Service,0.5687,model,True,False
+12210,bitext,Complaint,Finance,val,Finance,0.8863,model,True,True
+12246,bitext,Request,Finance,val,Customer Service,0.5725,model,False,False
+12254,cfpb,Complaint,Customer Service,val,Customer Service,0.4177,model,True,False
+12257,bitext,Complaint,Customer Service,val,Customer Service,0.8548,model,True,True
+12261,bitext,Request,Customer Service,val,Customer Service,0.9354,model,True,True
+12308,tickets,Request,Customer Service,val,Customer Service,0.4962,model,True,False
+12333,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12341,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.5999,model,True,True
+12345,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8933,model,True,True
+12346,bitext,Request,Customer Service,val,Customer Service,0.549,model,True,False
+12360,bitext,Request,Finance,val,Finance,0.573,model,True,True
+12377,bitext,Complaint,Customer Service,val,Customer Service,0.5899,model,True,True
+12382,cfpb,Complaint,Finance,val,Finance,0.7095,model,True,True
+12405,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.8588,model,True,True
+12431,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12435,cfpb,Complaint,Finance,val,Finance,0.8348,model,True,True
+12456,bitext,Request,Customer Service,val,Customer Service,0.8604,model,True,True
+12462,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+12474,bitext,Complaint,Finance,val,Finance,0.89,model,True,True
+12475,cfpb,Complaint,Finance,val,Finance,0.6329,model,True,True
+12478,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9739,model,True,True
+12495,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8106,model,True,True
+12508,bitext,Request,Finance,val,Finance,0.6882,model,True,True
+12537,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12540,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7961,model,True,True
+12544,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+12578,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.429,model,True,False
+12590,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12614,bitext,Request,Customer Service,val,Customer Service,0.5866,model,True,True
+12633,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12643,bitext,Request,Customer Service,val,IT & Technical Support,0.3779,model,False,False
+12647,tickets,Request,Customer Service,val,Customer Service,0.4274,model,True,False
+12653,cfpb,Complaint,Finance,val,General Administration,0.3948,model,False,False
+12656,bitext,Complaint,Customer Service,val,Customer Service,0.697,model,True,True
+12677,tickets,Complaint,Finance,val,Finance,1.0,keywords,True,True
+12694,tickets,Request,Customer Service,val,Customer Service,0.6426,model,True,True
+12705,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12723,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9886,model,True,True
+12747,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9159,model,True,True
+12755,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.5,model,True,False
+12783,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12788,bitext,Complaint,Customer Service,val,Customer Service,0.8619,model,True,True
+12811,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12843,bitext,Request,Customer Service,val,Customer Service,0.8509,model,True,True
+12909,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+12916,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7216,model,True,True
+12961,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+12967,bitext,Request,IT & Technical Support,val,IT & Technical Support,0.7395,model,True,True
+12969,cfpb,Complaint,Finance,val,Finance,0.8208,model,True,True
+12987,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+13038,bitext,Request,Finance,val,Finance,1.0,keywords,True,True
+13070,bitext,Request,Finance,val,General Administration,0.3611,model,False,False
+13088,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7322,model,True,True
+13111,bitext,Complaint,Finance,val,Finance,0.8323,model,True,True
+13113,bitext,Request,Customer Service,val,Customer Service,0.467,model,True,False
+13126,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9045,model,True,True
+13141,tickets,Complaint,Human Resources,val,IT & Technical Support,0.498,model,False,False
+13202,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6933,model,True,True
+13214,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13215,bitext,Request,Customer Service,val,IT & Technical Support,0.4611,model,False,False
+13230,cfpb,Complaint,Customer Service,val,Finance,0.4644,model,False,False
+13244,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13260,bitext,Request,Finance,val,Finance,0.545,model,True,False
+13278,enron,Request,General Administration,val,IT & Technical Support,0.3347,model,False,False
+13290,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9809,model,True,True
+13302,tickets,Request,Customer Service,val,IT & Technical Support,0.591,model,False,True
+13311,cfpb,Complaint,Finance,val,Finance,0.6815,model,True,True
+13365,tickets,Request,Customer Service,val,Customer Service,0.469,model,True,False
+13385,cfpb,Complaint,Customer Service,val,General Administration,0.3742,model,False,False
+13390,cfpb,Complaint,Customer Service,val,Customer Service,0.5309,model,True,False
+13423,bitext,Request,Finance,val,Finance,0.5395,model,True,False
+13439,tickets,Complaint,Finance,val,Finance,1.0,keywords,True,True
+13483,tickets,Request,IT & Technical Support,val,Finance,0.5265,model,False,False
+13489,cfpb,Complaint,Customer Service,val,Customer Service,0.4834,model,True,False
+13531,cfpb,Complaint,Finance,val,Finance,0.8863,model,True,True
+13543,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8735,model,True,True
+13585,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13594,cfpb,Complaint,Finance,val,Finance,0.5321,model,True,False
+13598,cfpb,Complaint,Customer Service,val,Finance,0.6112,model,False,True
+13613,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9426,model,True,True
+13651,cfpb,Complaint,Customer Service,val,Customer Service,0.4147,model,True,False
+13654,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13675,cfpb,Complaint,Finance,val,Finance,0.6382,model,True,True
+13688,tickets,Complaint,Customer Service,val,Customer Service,0.515,model,True,False
+13690,bitext,Complaint,Customer Service,val,Customer Service,0.7444,model,True,True
+13699,bitext,Request,Finance,val,Finance,0.9183,model,True,True
+13719,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13728,bitext,Complaint,Customer Service,val,Customer Service,0.9244,model,True,True
+13754,cfpb,Complaint,Finance,val,Finance,0.8759,model,True,True
+13779,bitext,Complaint,Finance,val,Finance,0.8905,model,True,True
+13834,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7933,model,True,True
+13850,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.6624,model,True,True
+13852,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13859,bitext,Request,Finance,val,Finance,0.568,model,True,False
+13911,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13921,tickets,Request,Customer Service,val,Customer Service,0.8113,model,True,True
+13954,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+13959,bitext,Request,Customer Service,val,Customer Service,0.5168,model,True,False
+13962,bitext,Request,Customer Service,val,Customer Service,0.3905,model,True,False
+13993,cfpb,Complaint,Customer Service,val,Finance,0.8877,model,False,True
+13997,bitext,Request,Finance,val,Finance,0.701,model,True,True
+14019,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7024,model,True,True
+14048,bitext,Request,Customer Service,val,Customer Service,0.4936,model,True,False
+14096,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.9134,model,True,True
+14097,cfpb,Complaint,Customer Service,val,Finance,0.7838,model,False,True
+14138,tickets,Request,Finance,val,Finance,0.7377,model,True,True
+14165,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+14192,bitext,Request,Finance,val,Finance,0.7834,model,True,True
+14203,bitext,Request,Customer Service,val,Customer Service,0.9126,model,True,True
+14246,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+14252,bitext,Complaint,Customer Service,val,Customer Service,0.738,model,True,True
+14254,cfpb,Complaint,Customer Service,val,Customer Service,0.4337,model,True,False
+14261,cfpb,Complaint,Finance,val,Finance,0.6141,model,True,True
+14322,cfpb,Complaint,Finance,val,Finance,0.5048,model,True,False
+14328,tickets,Request,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+14347,bitext,Request,Finance,val,Finance,0.5268,model,True,False
+14381,tickets,Request,Finance,val,Customer Service,0.522,model,False,False
+14396,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+14409,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6324,model,True,True
+14435,tickets,Request,Finance,val,Finance,0.7455,model,True,True
+14445,cfpb,Complaint,Customer Service,val,Finance,0.3557,model,False,False
+14461,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.8798,model,True,True
+14471,cfpb,Complaint,Finance,val,Finance,0.8954,model,True,True
+14522,bitext,Complaint,IT & Technical Support,val,IT & Technical Support,0.6635,model,True,True
+14563,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+14594,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+14626,cfpb,Complaint,Finance,val,General Administration,0.73,model,False,True
+14683,bitext,Request,Finance,val,Finance,0.5309,model,True,False
+14689,cfpb,Complaint,Finance,val,Finance,1.0,keywords,True,True
+14694,cfpb,Complaint,Finance,val,Finance,0.6239,model,True,True
+14785,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.7251,model,True,True
+14797,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.7793,model,True,True
+14803,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,1.0,keywords,True,True
+14847,bitext,Request,Customer Service,val,Customer Service,0.684,model,True,True
+14849,tickets,Complaint,IT & Technical Support,val,IT & Technical Support,0.9697,model,True,True
+14859,bitext,Request,Customer Service,val,Customer Service,0.6137,model,True,True
+14868,cfpb,Complaint,Customer Service,val,Customer Service,0.5415,model,True,False
+14901,tickets,Request,IT & Technical Support,val,IT & Technical Support,0.8095,model,True,True
+14956,cfpb,Complaint,Customer Service,val,Finance,0.6802,model,False,True
+14961,cfpb,Complaint,Finance,val,Finance,0.6399,model,True,True
+8,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7178,model,True,True
+9,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.8489,model,True,True
+39,enron,Request,General Administration,test,General Administration,0.7473,model,True,True
+53,cfpb,Complaint,Finance,test,Finance,0.8666,model,True,True
+56,cfpb,Complaint,Customer Service,test,Finance,0.8985,model,False,True
+84,cfpb,Complaint,Finance,test,Finance,0.4789,model,True,False
+93,bitext,Request,Finance,test,Finance,0.7101,model,True,True
+140,cfpb,Complaint,Finance,test,Finance,1.0,keywords,True,True
+147,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5591,model,True,False
+188,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+221,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9542,model,True,True
+238,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.6395,model,True,True
+278,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7488,model,True,True
+279,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7828,model,True,True
+300,bitext,Request,Finance,test,Finance,0.8606,model,True,True
+302,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+313,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+315,cfpb,Complaint,Finance,test,Finance,0.7731,model,True,True
+363,tickets,Request,Finance,test,Customer Service,0.5077,model,False,False
+365,bitext,Request,Customer Service,test,Customer Service,0.8728,model,True,True
+380,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+381,bitext,Request,Finance,test,Finance,0.5418,model,True,False
+415,bitext,Complaint,Customer Service,test,Customer Service,0.7233,model,True,True
+440,bitext,Request,Finance,test,Finance,0.9483,model,True,True
+457,bitext,Request,Finance,test,Finance,0.4464,model,True,False
+476,bitext,Request,Customer Service,test,Customer Service,0.9165,model,True,True
+518,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9467,model,True,True
+524,cfpb,Complaint,Finance,test,Finance,0.4769,model,True,False
+529,cfpb,Complaint,Finance,test,Finance,0.4765,model,True,False
+564,tickets,Complaint,Customer Service,test,Customer Service,1.0,keywords,True,True
+615,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+648,cfpb,Complaint,Customer Service,test,IT & Technical Support,0.3539,model,False,False
+653,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7446,model,True,True
+684,tickets,Request,Finance,test,IT & Technical Support,0.4433,model,False,False
+708,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9684,model,True,True
+723,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.7705,model,True,True
+735,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7425,model,True,True
+793,bitext,Complaint,Customer Service,test,Customer Service,0.8052,model,True,True
+797,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+886,bitext,Request,Finance,test,Finance,0.5317,model,True,False
+887,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+890,tickets,Request,Customer Service,test,Customer Service,0.4904,model,True,False
+896,tickets,Complaint,Customer Service,test,Customer Service,0.7131,model,True,True
+904,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8797,model,True,True
+958,bitext,Request,Finance,test,Finance,0.9096,model,True,True
+961,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9632,model,True,True
+962,cfpb,Complaint,Customer Service,test,Finance,0.9218,model,False,True
+1023,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.5463,model,True,False
+1080,cfpb,Complaint,Finance,test,Finance,0.5903,model,True,True
+1106,cfpb,Complaint,Customer Service,test,Customer Service,0.5834,model,True,True
+1114,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.7383,model,True,True
+1148,cfpb,Complaint,Finance,test,Finance,0.8349,model,True,True
+1156,cfpb,Complaint,Customer Service,test,General Administration,0.3724,model,False,False
+1164,bitext,Complaint,Customer Service,test,Customer Service,0.8605,model,True,True
+1166,cfpb,Complaint,Finance,test,Finance,0.6074,model,True,True
+1175,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8064,model,True,True
+1197,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9015,model,True,True
+1198,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+1296,bitext,Request,Customer Service,test,IT & Technical Support,0.4469,model,False,False
+1312,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8838,model,True,True
+1324,bitext,Request,Finance,test,Finance,0.571,model,True,False
+1346,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7357,model,True,True
+1388,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.852,model,True,True
+1399,tickets,Request,Customer Service,test,Customer Service,0.6123,model,True,True
+1456,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.745,model,True,True
+1490,tickets,Request,Customer Service,test,Customer Service,0.6541,model,True,True
+1519,bitext,Request,Customer Service,test,Customer Service,0.9292,model,True,True
+1584,bitext,Request,Customer Service,test,Customer Service,0.5749,model,True,True
+1608,bitext,Request,Finance,test,Finance,0.8444,model,True,True
+1675,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+1683,cfpb,Complaint,Finance,test,Customer Service,0.5684,model,False,False
+1699,bitext,Request,Customer Service,test,Customer Service,0.6424,model,True,True
+1703,bitext,Request,Finance,test,Finance,0.5452,model,True,False
+1747,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+1771,cfpb,Complaint,Finance,test,Finance,0.9144,model,True,True
+1775,tickets,Request,Customer Service,test,Customer Service,0.928,model,True,True
+1792,bitext,Request,Customer Service,test,Customer Service,0.8517,model,True,True
+1800,bitext,Complaint,Customer Service,test,Customer Service,0.8454,model,True,True
+1811,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+1815,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.8884,model,True,True
+1818,tickets,Request,Customer Service,test,IT & Technical Support,0.5804,model,False,True
+1872,bitext,Request,Customer Service,test,Customer Service,0.4284,model,True,False
+1914,bitext,Request,Customer Service,test,Customer Service,0.5329,model,True,False
+1923,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.8623,model,True,True
+2005,bitext,Request,Customer Service,test,Customer Service,0.5322,model,True,False
+2012,tickets,Request,Customer Service,test,Customer Service,0.6946,model,True,True
+2045,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+2065,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9774,model,True,True
+2095,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.5029,model,True,False
+2108,cfpb,Complaint,Finance,test,Customer Service,0.4193,model,False,False
+2111,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9787,model,True,True
+2119,cfpb,Complaint,Finance,test,Customer Service,0.4225,model,False,False
+2160,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.836,model,True,True
+2207,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+2221,bitext,Complaint,Finance,test,Finance,0.8992,model,True,True
+2243,tickets,Complaint,Customer Service,test,Customer Service,0.6144,model,True,True
+2249,bitext,Request,Customer Service,test,Customer Service,0.9554,model,True,True
+2251,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.807,model,True,True
+2253,bitext,Request,Customer Service,test,Customer Service,0.9067,model,True,True
+2265,cfpb,Complaint,Finance,test,Finance,0.4381,model,True,False
+2279,bitext,Request,Finance,test,Finance,0.9152,model,True,True
+2305,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+2311,cfpb,Complaint,Customer Service,test,Customer Service,0.4806,model,True,False
+2319,bitext,Request,Customer Service,test,Customer Service,0.5214,model,True,False
+2361,bitext,Request,Customer Service,test,Customer Service,0.5444,model,True,False
+2382,tickets,Request,Customer Service,test,IT & Technical Support,0.6227,model,False,True
+2388,bitext,Request,Finance,test,Finance,0.9209,model,True,True
+2412,cfpb,Complaint,Finance,test,Finance,0.4973,model,True,False
+2424,bitext,Request,Customer Service,test,Customer Service,0.5088,model,True,False
+2446,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+2468,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+2496,bitext,Request,Finance,test,Finance,0.5274,model,True,False
+2529,tickets,Complaint,Customer Service,test,IT & Technical Support,0.4219,model,False,False
+2537,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9521,model,True,True
+2560,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8285,model,True,True
+2565,tickets,Request,Customer Service,test,IT & Technical Support,0.6779,model,False,True
+2575,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.6071,model,True,True
+2612,bitext,Request,Customer Service,test,Customer Service,0.8629,model,True,True
+2649,tickets,Request,Finance,test,Finance,1.0,keywords,True,True
+2653,bitext,Request,Customer Service,test,Customer Service,0.8938,model,True,True
+2655,cfpb,Complaint,Finance,test,Customer Service,0.4631,model,False,False
+2668,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+2717,cfpb,Complaint,Customer Service,test,Finance,0.4885,model,False,False
+2759,bitext,Complaint,Finance,test,Finance,0.473,model,True,False
+2781,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+2821,cfpb,Complaint,Finance,test,Customer Service,0.4098,model,False,False
+2822,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+2823,bitext,Request,Customer Service,test,Customer Service,0.6798,model,True,True
+2848,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+2858,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9116,model,True,True
+2862,bitext,Request,Finance,test,Finance,0.8817,model,True,True
+2876,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+2891,bitext,Request,Customer Service,test,Customer Service,0.6306,model,True,True
+2907,bitext,Request,Customer Service,test,Customer Service,0.6283,model,True,True
+2945,cfpb,Complaint,Customer Service,test,Customer Service,0.6021,model,True,True
+3009,cfpb,Complaint,Finance,test,Finance,0.6802,model,True,True
+3026,tickets,Complaint,Customer Service,test,IT & Technical Support,0.4823,model,False,False
+3030,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+3101,bitext,Complaint,Finance,test,Finance,0.9248,model,True,True
+3107,cfpb,Complaint,Finance,test,Finance,0.5393,model,True,False
+3112,cfpb,Complaint,Finance,test,Finance,0.6822,model,True,True
+3139,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.668,model,True,True
+3150,bitext,Complaint,Finance,test,Finance,0.8234,model,True,True
+3152,bitext,Request,Finance,test,Customer Service,0.4121,model,False,False
+3172,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5265,model,True,False
+3184,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7777,model,True,True
+3189,bitext,Request,Finance,test,Finance,0.7688,model,True,True
+3212,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9786,model,True,True
+3296,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+3301,bitext,Request,Finance,test,Finance,0.5109,model,True,False
+3310,tickets,Request,Finance,test,Finance,0.6297,model,True,True
+3321,tickets,Request,Customer Service,test,Customer Service,0.7483,model,True,True
+3336,cfpb,Complaint,Finance,test,Finance,0.9506,model,True,True
+3347,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9611,model,True,True
+3368,bitext,Request,Customer Service,test,Customer Service,0.8991,model,True,True
+3400,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5641,model,True,False
+3410,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+3488,bitext,Request,Customer Service,test,Customer Service,0.8901,model,True,True
+3506,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8737,model,True,True
+3529,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+3604,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+3625,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8449,model,True,True
+3675,bitext,Request,Customer Service,test,Customer Service,0.5425,model,True,False
+3742,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9684,model,True,True
+3747,bitext,Request,Customer Service,test,Customer Service,0.573,model,True,False
+3822,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7366,model,True,True
+3829,tickets,Request,Customer Service,test,Customer Service,0.6028,model,True,True
+3863,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.904,model,True,True
+3876,bitext,Request,Finance,test,Customer Service,0.541,model,False,False
+3909,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+3938,bitext,Request,Customer Service,test,Customer Service,0.6181,model,True,True
+3942,bitext,Request,Customer Service,test,Customer Service,0.5718,model,True,False
+3982,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.7274,model,True,True
+4033,cfpb,Complaint,Finance,test,Finance,1.0,keywords,True,True
+4086,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4096,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7653,model,True,True
+4099,bitext,Complaint,Customer Service,test,Customer Service,0.7424,model,True,True
+4110,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.5889,model,True,True
+4118,bitext,Complaint,Finance,test,Finance,0.4556,model,True,False
+4177,bitext,Complaint,Finance,test,Finance,0.8192,model,True,True
+4193,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4204,bitext,Request,Customer Service,test,Customer Service,0.7917,model,True,True
+4217,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9528,model,True,True
+4233,bitext,Complaint,Finance,test,Finance,0.9553,model,True,True
+4272,bitext,Request,Customer Service,test,General Administration,0.5747,model,False,True
+4305,bitext,Complaint,Finance,test,Finance,0.9217,model,True,True
+4311,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4315,cfpb,Complaint,Customer Service,test,Finance,0.4776,model,False,False
+4337,bitext,Request,Customer Service,test,Customer Service,0.8354,model,True,True
+4340,bitext,Request,Finance,test,Finance,0.8956,model,True,True
+4381,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4433,tickets,Request,Customer Service,test,Customer Service,1.0,keywords,True,True
+4468,cfpb,Complaint,Finance,test,Finance,0.6824,model,True,True
+4493,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4497,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+4531,tickets,Request,General Administration,test,IT & Technical Support,0.9599,model,False,True
+4535,bitext,Request,Customer Service,test,Customer Service,0.4861,model,True,False
+4568,cfpb,Complaint,Finance,test,Finance,0.829,model,True,True
+4583,bitext,Complaint,Customer Service,test,Customer Service,0.6914,model,True,True
+4614,tickets,Request,Finance,test,IT & Technical Support,0.4654,model,False,False
+4625,cfpb,Complaint,Finance,test,Finance,0.4543,model,True,False
+4641,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9438,model,True,True
+4664,bitext,Request,Customer Service,test,Customer Service,0.648,model,True,True
+4669,cfpb,Complaint,Customer Service,test,Customer Service,0.5647,model,True,False
+4675,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.7017,model,True,True
+4719,bitext,Request,Finance,test,Finance,0.3917,model,True,False
+4726,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7571,model,True,True
+4728,bitext,Request,Customer Service,test,Customer Service,0.4341,model,True,False
+4729,bitext,Request,Finance,test,Finance,0.4806,model,True,False
+4737,cfpb,Complaint,Customer Service,test,Customer Service,0.5867,model,True,True
+4747,cfpb,Complaint,Finance,test,Finance,0.5996,model,True,True
+4756,bitext,Request,Customer Service,test,Customer Service,0.9025,model,True,True
+4794,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4832,cfpb,Complaint,Finance,test,Finance,0.6822,model,True,True
+4895,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+4905,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7254,model,True,True
+4924,cfpb,Complaint,Customer Service,test,Customer Service,0.5246,model,True,False
+4942,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9707,model,True,True
+4950,tickets,Request,Customer Service,test,IT & Technical Support,0.4867,model,False,False
+4953,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5007,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9529,model,True,True
+5022,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9834,model,True,True
+5038,bitext,Request,Customer Service,test,Customer Service,0.6865,model,True,True
+5041,tickets,Request,Customer Service,test,Customer Service,0.5819,model,True,True
+5048,bitext,Complaint,Customer Service,test,Customer Service,0.8185,model,True,True
+5065,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5216,model,True,False
+5073,cfpb,Complaint,Customer Service,test,Customer Service,0.5132,model,True,False
+5078,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9006,model,True,True
+5081,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9326,model,True,True
+5082,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5083,bitext,Request,Customer Service,test,Customer Service,0.8885,model,True,True
+5114,tickets,Request,Finance,test,Finance,1.0,keywords,True,True
+5136,tickets,Complaint,Customer Service,test,Customer Service,1.0,keywords,True,True
+5147,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5168,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.873,model,True,True
+5194,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5216,cfpb,Complaint,Finance,test,Finance,0.738,model,True,True
+5253,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9722,model,True,True
+5274,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9777,model,True,True
+5289,bitext,Request,Customer Service,test,Customer Service,0.6085,model,True,True
+5292,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5295,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8689,model,True,True
+5318,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5377,bitext,Request,Customer Service,test,Customer Service,0.919,model,True,True
+5395,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.516,model,True,False
+5401,cfpb,Complaint,Finance,test,IT & Technical Support,0.4093,model,False,False
+5407,bitext,Request,Customer Service,test,Customer Service,0.6903,model,True,True
+5425,bitext,Complaint,Customer Service,test,Customer Service,0.7415,model,True,True
+5455,bitext,Request,Customer Service,test,Customer Service,0.9086,model,True,True
+5475,bitext,Complaint,Customer Service,test,Customer Service,0.7901,model,True,True
+5488,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.6607,model,True,True
+5490,tickets,Request,Customer Service,test,Customer Service,0.8762,model,True,True
+5525,bitext,Request,Customer Service,test,IT & Technical Support,0.396,model,False,False
+5535,cfpb,Complaint,Finance,test,Finance,0.6712,model,True,True
+5539,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.6991,model,True,True
+5548,cfpb,Complaint,Finance,test,Finance,0.701,model,True,True
+5561,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5580,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5597,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5608,bitext,Request,Customer Service,test,Customer Service,0.8351,model,True,True
+5654,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5680,bitext,Complaint,Customer Service,test,Customer Service,0.5764,model,True,True
+5697,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5744,cfpb,Complaint,Customer Service,test,Customer Service,0.48,model,True,False
+5767,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5768,cfpb,Complaint,Customer Service,test,Customer Service,0.5876,model,True,True
+5769,bitext,Request,Finance,test,Finance,0.549,model,True,False
+5781,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7532,model,True,True
+5785,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5801,tickets,Request,Customer Service,test,Customer Service,0.7182,model,True,True
+5830,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5871,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5872,tickets,Complaint,Customer Service,test,IT & Technical Support,0.6901,model,False,True
+5896,cfpb,Complaint,Finance,test,Finance,0.915,model,True,True
+5925,cfpb,Complaint,Customer Service,test,General Administration,0.4484,model,False,False
+5943,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.6832,model,True,True
+5954,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+5991,cfpb,Complaint,Finance,test,Finance,0.6309,model,True,True
+5993,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9364,model,True,True
+6128,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7942,model,True,True
+6132,bitext,Request,Customer Service,test,Customer Service,0.7065,model,True,True
+6150,bitext,Request,Finance,test,Finance,0.6972,model,True,True
+6152,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6164,bitext,Request,Customer Service,test,Customer Service,0.8651,model,True,True
+6178,bitext,Request,Customer Service,test,Customer Service,0.9084,model,True,True
+6234,tickets,Request,IT & Technical Support,test,General Administration,0.499,model,False,False
+6282,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6306,bitext,Complaint,Finance,test,Finance,0.8443,model,True,True
+6318,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.8911,model,True,True
+6352,bitext,Request,Finance,test,Finance,0.7712,model,True,True
+6361,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6365,bitext,Request,Customer Service,test,Customer Service,0.5861,model,True,True
+6368,bitext,Request,Finance,test,Finance,0.7599,model,True,True
+6393,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.6967,model,True,True
+6414,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6450,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6453,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7349,model,True,True
+6475,cfpb,Complaint,Customer Service,test,Customer Service,0.5454,model,True,False
+6489,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6500,cfpb,Complaint,Finance,test,Customer Service,0.6283,model,False,True
+6524,bitext,Complaint,Finance,test,Finance,0.9331,model,True,True
+6537,bitext,Complaint,Customer Service,test,Customer Service,0.6493,model,True,True
+6541,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6561,bitext,Complaint,Finance,test,Finance,0.7972,model,True,True
+6580,cfpb,Complaint,Finance,test,Finance,0.8018,model,True,True
+6613,bitext,Complaint,Customer Service,test,Customer Service,0.6956,model,True,True
+6617,cfpb,Complaint,Finance,test,Finance,0.7333,model,True,True
+6630,tickets,Request,Customer Service,test,Customer Service,0.6811,model,True,True
+6645,bitext,Complaint,Customer Service,test,Customer Service,0.8136,model,True,True
+6672,bitext,Request,Finance,test,Finance,0.5249,model,True,False
+6695,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6716,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6725,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8482,model,True,True
+6757,bitext,Complaint,Finance,test,Finance,0.9232,model,True,True
+6773,cfpb,Complaint,Finance,test,Finance,0.4647,model,True,False
+6777,cfpb,Complaint,Customer Service,test,Customer Service,0.4818,model,True,False
+6826,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9784,model,True,True
+6862,tickets,Complaint,IT & Technical Support,test,Customer Service,0.4929,model,False,False
+6868,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6881,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+6894,cfpb,Complaint,Finance,test,Finance,0.7309,model,True,True
+6924,bitext,Request,Customer Service,test,Customer Service,0.6728,model,True,True
+6943,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8799,model,True,True
+6946,tickets,Request,IT & Technical Support,test,Customer Service,0.8081,model,False,True
+6963,cfpb,Complaint,Finance,test,Finance,0.5054,model,True,False
+6967,cfpb,Complaint,Customer Service,test,General Administration,0.3849,model,False,False
+6970,cfpb,Complaint,Finance,test,Finance,0.7442,model,True,True
+6976,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7709,model,True,True
+7001,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7010,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7026,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7033,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7080,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7096,bitext,Complaint,Customer Service,test,Customer Service,0.6863,model,True,True
+7145,bitext,Request,Finance,test,Finance,0.5183,model,True,False
+7180,cfpb,Complaint,Finance,test,Finance,0.8429,model,True,True
+7233,tickets,Request,Customer Service,test,Customer Service,0.9643,model,True,True
+7241,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9723,model,True,True
+7264,tickets,Request,Customer Service,test,Customer Service,0.8801,model,True,True
+7297,tickets,Request,Finance,test,Finance,1.0,keywords,True,True
+7322,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9534,model,True,True
+7341,bitext,Request,Customer Service,test,Customer Service,0.9411,model,True,True
+7361,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+7371,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.7553,model,True,True
+7380,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.621,model,True,True
+7417,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7459,cfpb,Complaint,Finance,test,Finance,0.4823,model,True,False
+7470,bitext,Request,Customer Service,test,Customer Service,0.8246,model,True,True
+7503,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7991,model,True,True
+7526,cfpb,Complaint,Finance,test,Customer Service,0.4203,model,False,False
+7563,bitext,Request,Finance,test,Finance,0.4985,model,True,False
+7577,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8276,model,True,True
+7619,bitext,Request,Customer Service,test,Customer Service,0.6848,model,True,True
+7642,tickets,Request,IT & Technical Support,test,Customer Service,0.5801,model,False,True
+7657,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9001,model,True,True
+7673,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8911,model,True,True
+7674,tickets,Request,Customer Service,test,Customer Service,0.5474,model,True,False
+7681,tickets,Request,Customer Service,test,Customer Service,1.0,keywords,True,True
+7688,bitext,Complaint,Customer Service,test,Customer Service,0.8523,model,True,True
+7698,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7708,cfpb,Complaint,Finance,test,Finance,0.6632,model,True,True
+7709,bitext,Request,Finance,test,Finance,0.8776,model,True,True
+7713,cfpb,Complaint,Customer Service,test,Customer Service,0.4974,model,True,False
+7720,bitext,Complaint,Finance,test,Finance,0.8754,model,True,True
+7724,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.9141,model,True,True
+7751,cfpb,Complaint,Finance,test,Finance,0.502,model,True,False
+7756,bitext,Request,Customer Service,test,Customer Service,0.7032,model,True,True
+7771,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.723,model,True,True
+7777,bitext,Request,Customer Service,test,Customer Service,0.8994,model,True,True
+7800,cfpb,Complaint,Finance,test,Finance,0.6439,model,True,True
+7817,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+7832,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5563,model,True,False
+7849,bitext,Complaint,Customer Service,test,Customer Service,0.6107,model,True,True
+7853,bitext,Request,Customer Service,test,Customer Service,0.9174,model,True,True
+7913,bitext,Request,Finance,test,Finance,0.8462,model,True,True
+7919,bitext,Complaint,Finance,test,Finance,0.6786,model,True,True
+7933,bitext,Request,Customer Service,test,Customer Service,0.7592,model,True,True
+7950,bitext,Request,Customer Service,test,Customer Service,0.4842,model,True,False
+7954,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7582,model,True,True
+8051,cfpb,Complaint,Finance,test,Customer Service,0.643,model,False,True
+8067,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8076,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8090,tickets,Complaint,Finance,test,Finance,0.9725,model,True,True
+8115,tickets,Request,Customer Service,test,Customer Service,0.8144,model,True,True
+8157,tickets,Request,IT & Technical Support,test,Finance,0.6758,model,False,True
+8200,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8717,model,True,True
+8213,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+8222,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8405,model,True,True
+8239,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8243,bitext,Request,Customer Service,test,Customer Service,0.8712,model,True,True
+8266,cfpb,Complaint,Customer Service,test,Finance,0.6433,model,False,True
+8300,cfpb,Complaint,Finance,test,Finance,0.6311,model,True,True
+8301,bitext,Request,Finance,test,Finance,0.4147,model,True,False
+8305,bitext,Request,Customer Service,test,Customer Service,0.5473,model,True,False
+8309,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7459,model,True,True
+8320,bitext,Request,Customer Service,test,Customer Service,0.6307,model,True,True
+8332,cfpb,Complaint,Customer Service,test,Finance,0.6402,model,False,True
+8358,bitext,Complaint,Customer Service,test,Customer Service,0.5403,model,True,False
+8371,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.5512,model,True,False
+8373,cfpb,Complaint,Finance,test,Finance,0.6387,model,True,True
+8375,bitext,Request,Finance,test,Finance,0.8334,model,True,True
+8396,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9593,model,True,True
+8403,cfpb,Complaint,Customer Service,test,Customer Service,0.4996,model,True,False
+8413,bitext,Request,Customer Service,test,Customer Service,0.5645,model,True,False
+8426,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8431,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8445,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8461,bitext,Request,Finance,test,Finance,0.8891,model,True,True
+8477,bitext,Complaint,Finance,test,Finance,0.8415,model,True,True
+8479,cfpb,Complaint,Customer Service,test,Customer Service,0.4825,model,True,False
+8489,tickets,Request,IT & Technical Support,test,Customer Service,0.8114,model,False,True
+8528,cfpb,Complaint,Finance,test,General Administration,0.3351,model,False,False
+8535,bitext,Request,Customer Service,test,Customer Service,0.4641,model,True,False
+8580,bitext,Request,Customer Service,test,Customer Service,0.5666,model,True,False
+8583,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7101,model,True,True
+8636,bitext,Request,Customer Service,test,Customer Service,0.6894,model,True,True
+8639,bitext,Request,Customer Service,test,Customer Service,0.8198,model,True,True
+8656,bitext,Complaint,IT & Technical Support,test,Finance,0.4448,model,False,False
+8660,tickets,Request,Customer Service,test,Customer Service,1.0,keywords,True,True
+8668,cfpb,Complaint,Finance,test,Finance,0.616,model,True,True
+8708,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+8747,tickets,Complaint,Finance,test,Finance,0.3794,model,True,False
+8764,bitext,Request,Customer Service,test,Customer Service,0.6612,model,True,True
+8765,cfpb,Complaint,Finance,test,Finance,0.9854,model,True,True
+8766,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9123,model,True,True
+8771,bitext,Complaint,Finance,test,Finance,0.8137,model,True,True
+8784,cfpb,Complaint,Customer Service,test,IT & Technical Support,0.3673,model,False,False
+8798,cfpb,Complaint,Finance,test,Finance,0.9761,model,True,True
+8863,bitext,Complaint,Customer Service,test,Customer Service,0.8482,model,True,True
+8884,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+8925,bitext,Complaint,Finance,test,Finance,0.9039,model,True,True
+8975,cfpb,Complaint,Finance,test,Finance,0.4944,model,True,False
+9004,tickets,Complaint,Customer Service,test,Customer Service,0.4872,model,True,False
+9012,cfpb,Complaint,Finance,test,Finance,0.9302,model,True,True
+9020,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9031,bitext,Request,Customer Service,test,Customer Service,0.72,model,True,True
+9039,bitext,Complaint,Customer Service,test,Customer Service,0.7054,model,True,True
+9070,cfpb,Complaint,Finance,test,Finance,0.4777,model,True,False
+9072,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.5371,model,True,False
+9105,bitext,Complaint,Customer Service,test,Customer Service,0.6809,model,True,True
+9182,cfpb,Complaint,Finance,test,Finance,0.657,model,True,True
+9191,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8508,model,True,True
+9223,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9238,bitext,Request,Finance,test,Finance,0.5228,model,True,False
+9274,bitext,Request,Customer Service,test,Customer Service,0.8878,model,True,True
+9293,bitext,Request,Customer Service,test,Customer Service,0.8316,model,True,True
+9389,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8266,model,True,True
+9416,bitext,Complaint,Finance,test,Finance,0.86,model,True,True
+9425,cfpb,Complaint,Customer Service,test,Finance,0.5383,model,False,False
+9445,bitext,Complaint,Customer Service,test,Customer Service,0.7394,model,True,True
+9448,bitext,Request,Customer Service,test,Customer Service,0.5733,model,True,True
+9456,bitext,Request,Customer Service,test,Customer Service,0.8063,model,True,True
+9486,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7931,model,True,True
+9509,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9533,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9534,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9566,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.873,model,True,True
+9583,tickets,Request,Finance,test,Finance,0.6808,model,True,True
+9619,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.7924,model,True,True
+9622,bitext,Complaint,Customer Service,test,Customer Service,0.7504,model,True,True
+9656,bitext,Request,Finance,test,Finance,0.7529,model,True,True
+9673,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.8838,model,True,True
+9677,tickets,Request,Customer Service,test,Customer Service,0.7428,model,True,True
+9690,bitext,Request,Finance,test,Finance,0.5683,model,True,False
+9695,bitext,Request,Customer Service,test,Customer Service,0.9112,model,True,True
+9702,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9755,bitext,Complaint,Customer Service,test,Customer Service,0.7244,model,True,True
+9785,bitext,Request,Customer Service,test,Customer Service,0.5295,model,True,False
+9790,bitext,Complaint,Customer Service,test,Customer Service,0.7623,model,True,True
+9832,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9385,model,True,True
+9839,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9891,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9899,bitext,Complaint,Customer Service,test,Customer Service,0.7069,model,True,True
+9907,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+9922,cfpb,Complaint,Finance,test,Customer Service,0.4386,model,False,False
+9952,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.6323,model,True,True
+10003,bitext,Request,Customer Service,test,Customer Service,0.6389,model,True,True
+10013,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10021,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.6125,model,True,True
+10033,cfpb,Complaint,Customer Service,test,Finance,0.5029,model,False,False
+10046,bitext,Request,Customer Service,test,Customer Service,0.6671,model,True,True
+10069,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.9171,model,True,True
+10070,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10088,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10131,cfpb,Complaint,Customer Service,test,Finance,0.7517,model,False,True
+10142,bitext,Complaint,Finance,test,Finance,0.8667,model,True,True
+10174,bitext,Request,Customer Service,test,Customer Service,0.8098,model,True,True
+10195,bitext,Request,Customer Service,test,Customer Service,0.8988,model,True,True
+10207,cfpb,Complaint,Customer Service,test,Customer Service,0.4869,model,True,False
+10226,tickets,Request,Customer Service,test,Customer Service,0.7124,model,True,True
+10283,cfpb,Complaint,Finance,test,Finance,0.9358,model,True,True
+10310,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+10320,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9297,model,True,True
+10347,tickets,Complaint,IT & Technical Support,test,Customer Service,0.4648,model,False,False
+10348,cfpb,Complaint,Finance,test,Finance,0.5865,model,True,True
+10372,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.6949,model,True,True
+10373,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10375,cfpb,Complaint,Finance,test,Finance,0.7989,model,True,True
+10419,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9551,model,True,True
+10476,bitext,Request,Customer Service,test,Customer Service,0.5247,model,True,False
+10494,bitext,Complaint,Customer Service,test,Customer Service,0.6835,model,True,True
+10584,bitext,Request,Customer Service,test,Customer Service,0.8775,model,True,True
+10590,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9405,model,True,True
+10601,bitext,Complaint,Customer Service,test,Customer Service,0.8269,model,True,True
+10626,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10632,cfpb,Complaint,Customer Service,test,Customer Service,0.6505,model,True,True
+10656,cfpb,Complaint,Finance,test,Finance,0.5408,model,True,False
+10676,bitext,Request,Customer Service,test,Customer Service,0.9128,model,True,True
+10712,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10715,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.8467,model,True,True
+10746,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10749,cfpb,Complaint,Finance,test,Finance,0.3937,model,True,False
+10835,bitext,Request,Customer Service,test,Customer Service,0.7854,model,True,True
+10841,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10875,bitext,Request,Customer Service,test,Customer Service,0.5481,model,True,False
+10887,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.8283,model,True,True
+10903,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+10914,bitext,Request,Customer Service,test,Customer Service,0.7878,model,True,True
+10954,bitext,Request,Customer Service,test,Customer Service,0.8721,model,True,True
+10962,cfpb,Complaint,Finance,test,Finance,0.5873,model,True,True
+10970,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.8733,model,True,True
+10977,cfpb,Complaint,Finance,test,Finance,0.807,model,True,True
+10983,cfpb,Complaint,Finance,test,Finance,0.7298,model,True,True
+11010,bitext,Request,Finance,test,Finance,0.7364,model,True,True
+11043,bitext,Complaint,Customer Service,test,Customer Service,0.8299,model,True,True
+11059,cfpb,Complaint,Finance,test,Finance,0.398,model,True,False
+11065,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7715,model,True,True
+11082,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11095,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11129,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11132,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.7919,model,True,True
+11146,bitext,Request,Customer Service,test,Customer Service,0.5208,model,True,False
+11162,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11185,bitext,Request,Customer Service,test,Customer Service,0.6331,model,True,True
+11187,bitext,Request,Customer Service,test,Customer Service,0.6015,model,True,True
+11199,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.813,model,True,True
+11203,enron,Request,General Administration,test,General Administration,0.8113,model,True,True
+11216,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8782,model,True,True
+11224,bitext,Complaint,Customer Service,test,Customer Service,0.6903,model,True,True
+11242,bitext,Request,Customer Service,test,Customer Service,0.7429,model,True,True
+11286,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11288,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11308,cfpb,Complaint,Finance,test,Finance,0.8905,model,True,True
+11331,bitext,Complaint,Finance,test,Finance,0.8478,model,True,True
+11338,bitext,Request,Customer Service,test,Customer Service,0.8697,model,True,True
+11375,bitext,Request,Customer Service,test,General Administration,0.3959,model,False,False
+11428,bitext,Complaint,Finance,test,Finance,0.8032,model,True,True
+11432,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.4194,model,True,False
+11472,bitext,Request,Finance,test,Finance,0.8663,model,True,True
+11527,bitext,Request,Finance,test,Finance,0.5438,model,True,False
+11534,bitext,Request,Customer Service,test,Customer Service,0.4903,model,True,False
+11561,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11582,bitext,Request,Customer Service,test,Customer Service,0.8209,model,True,True
+11621,tickets,Complaint,Customer Service,test,IT & Technical Support,0.4636,model,False,False
+11631,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8434,model,True,True
+11634,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.938,model,True,True
+11637,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.6725,model,True,True
+11659,bitext,Request,Customer Service,test,Customer Service,0.8594,model,True,True
+11681,bitext,Request,Customer Service,test,Customer Service,0.6361,model,True,True
+11686,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+11732,bitext,Request,Customer Service,test,Customer Service,0.5384,model,True,False
+11751,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9785,model,True,True
+11754,bitext,Request,Finance,test,Finance,0.4777,model,True,False
+11755,bitext,Request,Finance,test,Finance,0.8548,model,True,True
+11803,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+11810,tickets,Complaint,IT & Technical Support,test,Human Resources,1.0,hr_rule,False,True
+11903,tickets,Request,IT & Technical Support,test,Customer Service,0.6886,model,False,True
+11915,bitext,Request,Customer Service,test,Customer Service,0.6368,model,True,True
+11938,bitext,Complaint,Finance,test,Finance,0.8302,model,True,True
+11961,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8148,model,True,True
+11964,bitext,Complaint,Finance,test,Finance,0.7951,model,True,True
+11971,bitext,Request,Customer Service,test,Customer Service,0.918,model,True,True
+11997,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9731,model,True,True
+12000,tickets,Complaint,Customer Service,test,Customer Service,1.0,keywords,True,True
+12005,bitext,Request,Finance,test,Finance,0.5851,model,True,True
+12008,bitext,Request,Finance,test,Finance,0.3942,model,True,False
+12026,bitext,Complaint,Customer Service,test,Customer Service,0.8081,model,True,True
+12064,tickets,Request,IT & Technical Support,test,General Administration,0.5573,model,False,False
+12076,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.7751,model,True,True
+12080,cfpb,Complaint,Customer Service,test,Finance,0.5269,model,False,False
+12120,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8565,model,True,True
+12136,cfpb,Complaint,Customer Service,test,Customer Service,0.3426,model,True,False
+12144,bitext,Request,Finance,test,Finance,0.5451,model,True,False
+12155,bitext,Complaint,Customer Service,test,Customer Service,0.6807,model,True,True
+12170,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7508,model,True,True
+12171,bitext,Request,Customer Service,test,Customer Service,0.8737,model,True,True
+12177,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.8674,model,True,True
+12190,cfpb,Complaint,Finance,test,Finance,0.8293,model,True,True
+12203,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8015,model,True,True
+12247,bitext,Request,Customer Service,test,Customer Service,0.9258,model,True,True
+12253,bitext,Request,Customer Service,test,Customer Service,0.7113,model,True,True
+12260,cfpb,Complaint,Finance,test,Finance,0.8937,model,True,True
+12263,tickets,Request,Customer Service,test,Customer Service,0.7347,model,True,True
+12266,bitext,Request,Customer Service,test,Customer Service,0.6853,model,True,True
+12269,bitext,Request,Customer Service,test,Customer Service,0.9544,model,True,True
+12279,bitext,Complaint,Customer Service,test,Customer Service,0.8491,model,True,True
+12306,cfpb,Complaint,Finance,test,Finance,0.9384,model,True,True
+12337,bitext,Complaint,Customer Service,test,Customer Service,0.8081,model,True,True
+12352,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12388,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12390,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12391,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12413,bitext,Request,Finance,test,Finance,0.5812,model,True,True
+12428,cfpb,Complaint,Finance,test,Finance,0.8682,model,True,True
+12441,cfpb,Complaint,Customer Service,test,Customer Service,0.6856,model,True,True
+12448,bitext,Request,Customer Service,test,Customer Service,0.5831,model,True,True
+12468,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7907,model,True,True
+12548,bitext,Request,Customer Service,test,Customer Service,0.5036,model,True,False
+12556,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.5708,model,True,False
+12575,bitext,Request,Customer Service,test,IT & Technical Support,0.3481,model,False,False
+12616,bitext,Request,Customer Service,test,Customer Service,0.8157,model,True,True
+12622,bitext,Request,Customer Service,test,Customer Service,0.6468,model,True,True
+12629,bitext,Complaint,Customer Service,test,Customer Service,0.7589,model,True,True
+12638,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9378,model,True,True
+12667,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12674,tickets,Request,Customer Service,test,Customer Service,1.0,keywords,True,True
+12714,bitext,Request,Finance,test,Finance,0.6083,model,True,True
+12759,cfpb,Complaint,Customer Service,test,Finance,0.601,model,False,True
+12791,tickets,Complaint,Finance,test,Finance,1.0,keywords,True,True
+12801,bitext,Request,Finance,test,Finance,0.4598,model,True,False
+12805,cfpb,Complaint,Finance,test,Finance,0.5853,model,True,True
+12810,tickets,Request,Customer Service,test,Customer Service,0.8925,model,True,True
+12815,tickets,Request,Customer Service,test,Customer Service,0.5445,model,True,False
+12817,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12834,bitext,Request,Finance,test,Finance,0.8359,model,True,True
+12836,bitext,Complaint,Customer Service,test,Customer Service,0.7625,model,True,True
+12841,bitext,Complaint,Finance,test,Finance,0.8826,model,True,True
+12865,cfpb,Complaint,Finance,test,Finance,0.4846,model,True,False
+12873,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.8588,model,True,True
+12876,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12899,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12902,bitext,Request,Finance,test,Finance,0.855,model,True,True
+12917,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+12977,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+12991,bitext,Complaint,Customer Service,test,Customer Service,0.7437,model,True,True
+12993,bitext,Request,Customer Service,test,Customer Service,0.8315,model,True,True
+13004,cfpb,Complaint,Finance,test,Finance,0.7088,model,True,True
+13015,cfpb,Complaint,Finance,test,General Administration,0.3495,model,False,False
+13058,cfpb,Complaint,Finance,test,Finance,0.9191,model,True,True
+13063,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.7648,model,True,True
+13092,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.4853,model,True,False
+13103,cfpb,Complaint,Customer Service,test,Finance,0.5356,model,False,False
+13115,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13133,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13159,cfpb,Complaint,Finance,test,Finance,0.7363,model,True,True
+13160,cfpb,Complaint,Finance,test,Finance,0.477,model,True,False
+13163,cfpb,Complaint,Finance,test,Customer Service,0.5871,model,False,True
+13170,tickets,Request,Finance,test,Finance,1.0,keywords,True,True
+13188,cfpb,Complaint,Finance,test,Finance,0.8545,model,True,True
+13217,tickets,Request,Customer Service,test,Customer Service,0.8033,model,True,True
+13241,bitext,Request,Customer Service,test,Customer Service,0.3621,model,True,False
+13268,bitext,Request,Finance,test,Finance,1.0,keywords,True,True
+13271,bitext,Request,Customer Service,test,Customer Service,0.5796,model,True,True
+13285,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13330,bitext,Request,Customer Service,test,Customer Service,0.5822,model,True,True
+13332,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13349,bitext,Request,Finance,test,Finance,0.5827,model,True,True
+13356,cfpb,Complaint,Finance,test,Finance,0.5538,model,True,False
+13363,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13366,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13376,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9489,model,True,True
+13378,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7652,model,True,True
+13388,tickets,Complaint,IT & Technical Support,test,Customer Service,0.5651,model,False,False
+13412,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.6992,model,True,True
+13417,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+13474,cfpb,Complaint,Finance,test,Finance,1.0,keywords,True,True
+13480,cfpb,Complaint,Finance,test,General Administration,0.5268,model,False,False
+13491,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9776,model,True,True
+13495,tickets,Request,Customer Service,test,Customer Service,0.6719,model,True,True
+13506,tickets,Complaint,Finance,test,Finance,1.0,keywords,True,True
+13518,bitext,Request,Customer Service,test,Customer Service,0.7596,model,True,True
+13526,bitext,Complaint,Finance,test,Finance,0.9485,model,True,True
+13548,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9154,model,True,True
+13584,bitext,Request,Finance,test,Finance,0.7547,model,True,True
+13602,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,0.9753,model,True,True
+13605,tickets,Request,Customer Service,test,Customer Service,1.0,keywords,True,True
+13641,cfpb,Complaint,Finance,test,Finance,0.6367,model,True,True
+13643,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.6581,model,True,True
+13647,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.7813,model,True,True
+13670,cfpb,Complaint,Finance,test,Finance,1.0,keywords,True,True
+13706,tickets,Complaint,Customer Service,test,Customer Service,0.5952,model,True,True
+13707,tickets,Request,Finance,test,IT & Technical Support,0.6727,model,False,True
+13711,bitext,Request,Customer Service,test,Customer Service,0.9298,model,True,True
+13742,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.7942,model,True,True
+13747,bitext,Request,Customer Service,test,Finance,0.5319,model,False,False
+13756,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8718,model,True,True
+13757,bitext,Complaint,Customer Service,test,Customer Service,0.731,model,True,True
+13772,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.4629,model,True,False
+13825,bitext,Request,Customer Service,test,Customer Service,0.5478,model,True,False
+13845,cfpb,Complaint,Finance,test,Finance,0.5815,model,True,True
+13851,bitext,Request,Customer Service,test,Customer Service,0.8823,model,True,True
+13895,bitext,Request,Customer Service,test,Customer Service,0.5697,model,True,False
+13938,cfpb,Complaint,Finance,test,Finance,0.5521,model,True,False
+13942,cfpb,Complaint,Finance,test,Finance,0.8269,model,True,True
+13958,cfpb,Complaint,Finance,test,Finance,0.5646,model,True,False
+13970,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5827,model,True,True
+14017,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14044,bitext,Request,Customer Service,test,IT & Technical Support,0.4684,model,False,False
+14052,bitext,Request,Finance,test,Finance,0.5828,model,True,True
+14078,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9654,model,True,True
+14106,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5889,model,True,True
+14117,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14126,bitext,Request,Customer Service,test,Customer Service,0.9389,model,True,True
+14160,bitext,Request,Customer Service,test,Customer Service,0.5839,model,True,True
+14178,tickets,Complaint,Customer Service,test,IT & Technical Support,0.4992,model,False,False
+14184,cfpb,Complaint,Finance,test,General Administration,0.4455,model,False,False
+14201,tickets,Request,Customer Service,test,Customer Service,1.0,keywords,True,True
+14244,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14256,tickets,Request,Customer Service,test,Customer Service,0.6081,model,True,True
+14258,bitext,Request,Customer Service,test,Customer Service,0.7777,model,True,True
+14284,cfpb,Complaint,Finance,test,Finance,0.6755,model,True,True
+14304,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14324,cfpb,Complaint,Finance,test,Finance,0.8929,model,True,True
+14327,bitext,Complaint,Customer Service,test,Customer Service,0.7682,model,True,True
+14387,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.9608,model,True,True
+14421,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.8496,model,True,True
+14428,enron,Request,General Administration,test,General Administration,0.5753,model,True,True
+14437,tickets,Request,Customer Service,test,Customer Service,0.942,model,True,True
+14440,bitext,Request,Customer Service,test,General Administration,0.3969,model,False,False
+14459,bitext,Complaint,Finance,test,Finance,0.9257,model,True,True
+14506,bitext,Request,Customer Service,test,Finance,0.4487,model,False,False
+14543,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14551,tickets,Request,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14600,bitext,Complaint,Customer Service,test,Customer Service,0.8446,model,True,True
+14646,tickets,Request,Finance,test,Finance,1.0,keywords,True,True
+14660,bitext,Request,Customer Service,test,Customer Service,0.8925,model,True,True
+14670,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14676,cfpb,Complaint,Finance,test,Finance,1.0,keywords,True,True
+14713,bitext,Complaint,IT & Technical Support,test,IT & Technical Support,0.4756,model,True,False
+14730,bitext,Request,Customer Service,test,Customer Service,0.5964,model,True,True
+14731,tickets,Request,Customer Service,test,Customer Service,0.7302,model,True,True
+14732,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14747,bitext,Request,Customer Service,test,Customer Service,0.9213,model,True,True
+14750,bitext,Complaint,Customer Service,test,Customer Service,0.8221,model,True,True
+14760,bitext,Request,Customer Service,test,Customer Service,0.8892,model,True,True
+14762,cfpb,Complaint,Customer Service,test,Customer Service,0.4894,model,True,False
+14788,bitext,Request,Customer Service,test,Customer Service,0.8935,model,True,True
+14804,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14827,bitext,Request,Customer Service,test,Customer Service,0.6191,model,True,True
+14834,bitext,Request,IT & Technical Support,test,IT & Technical Support,0.8696,model,True,True
+14841,cfpb,Complaint,Finance,test,Finance,0.9487,model,True,True
+14857,bitext,Complaint,Finance,test,Finance,0.7933,model,True,True
+14860,tickets,Request,Customer Service,test,Customer Service,0.7222,model,True,True
+14882,tickets,Complaint,Finance,test,Finance,1.0,keywords,True,True
+14908,tickets,Request,IT & Technical Support,test,IT & Technical Support,0.5792,model,True,True
+14917,tickets,Complaint,IT & Technical Support,test,IT & Technical Support,1.0,keywords,True,True
+14949,bitext,Complaint,Customer Service,test,Customer Service,0.9192,model,True,True
+14964,bitext,Complaint,Customer Service,test,Customer Service,0.5196,model,True,False
+14989,cfpb,Complaint,Finance,test,General Administration,0.5752,model,False,True
+14990,bitext,Request,Customer Service,test,Customer Service,0.9084,model,True,True
+unseen_030,banking77,Complaint,Finance,"unseen (labels not reviewed)",Finance,0.6011,model,True,True
+unseen_031,banking77,Complaint,Finance,"unseen (labels not reviewed)",Finance,1.0,keywords,True,True
+unseen_032,banking77,Complaint,Finance,"unseen (labels not reviewed)",Customer Service,0.5953,model,False,True
+unseen_033,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Finance,0.8613,model,False,True
+unseen_034,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.6063,model,True,True
+unseen_035,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",General Administration,0.5057,model,False,False
+unseen_036,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.5791,model,True,True
+unseen_037,banking77,Complaint,Finance,"unseen (labels not reviewed)",Finance,0.8144,model,True,True
+unseen_038,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.4832,model,True,False
+unseen_039,banking77,Complaint,Finance,"unseen (labels not reviewed)",Finance,1.0,keywords,True,True
+unseen_040,banking77,Complaint,Finance,"unseen (labels not reviewed)",Finance,0.3498,model,True,False
+unseen_041,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.4406,model,True,False
+unseen_042,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.406,model,True,False
+unseen_043,banking77,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.6009,model,True,True
+unseen_044,banking77,Complaint,Finance,"unseen (labels not reviewed)",Finance,0.8828,model,True,True
+unseen_045,banking77,Request,Customer Service,"unseen (labels not reviewed)",IT & Technical Support,0.5143,model,False,False
+unseen_046,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.9056,model,True,True
+unseen_047,banking77,Request,Customer Service,"unseen (labels not reviewed)",IT & Technical Support,0.7183,model,False,True
+unseen_048,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.7557,model,True,True
+unseen_049,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.9441,model,True,True
+unseen_050,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.8541,model,True,True
+unseen_051,banking77,Request,Customer Service,"unseen (labels not reviewed)",IT & Technical Support,0.6168,model,False,True
+unseen_052,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.6973,model,True,True
+unseen_053,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.4702,model,True,False
+unseen_054,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.7976,model,True,True
+unseen_055,banking77,Request,Customer Service,"unseen (labels not reviewed)",IT & Technical Support,0.5749,model,False,True
+unseen_056,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.556,model,True,False
+unseen_057,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.7148,model,True,True
+unseen_058,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.7232,model,True,True
+unseen_059,banking77,Request,Customer Service,"unseen (labels not reviewed)",Customer Service,0.7207,model,True,True
+unseen_060,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.6839,model,True,True
+unseen_061,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.6672,model,True,True
+unseen_062,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.4088,model,True,False
+unseen_063,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.5106,model,True,False
+unseen_064,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",General Administration,0.4301,model,False,False
+unseen_065,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",General Administration,0.3494,model,False,False
+unseen_066,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Finance,0.3433,model,False,False
+unseen_067,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.5013,model,True,False
+unseen_068,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.5114,model,True,False
+unseen_069,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.7313,model,True,True
+unseen_070,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.9078,model,True,True
+unseen_071,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.6906,model,True,True
+unseen_072,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.4624,model,True,False
+unseen_073,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,1.0,keywords,True,True
+unseen_074,amazon_reviews,Complaint,Customer Service,"unseen (labels not reviewed)",Customer Service,0.9186,model,True,True
+unseen_075,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,0.6059,model,False,True
+unseen_076,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,0.7003,model,False,True
+unseen_077,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,0.5777,model,True,True
+unseen_078,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,0.7605,model,True,True
+unseen_079,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,1.0,keywords,True,True
+unseen_080,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,0.6212,model,True,True
+unseen_081,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,0.4887,model,True,False
+unseen_082,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,0.5024,model,False,False
+unseen_083,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,0.4811,model,False,False
+unseen_084,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,1.0,keywords,False,True
+unseen_085,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,0.6923,model,False,True
+unseen_086,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,1.0,keywords,True,True
+unseen_087,business_emails,Request,General Administration,"unseen (labels not reviewed)",IT & Technical Support,0.6175,model,False,True
+unseen_088,business_emails,Request,General Administration,"unseen (labels not reviewed)",General Administration,1.0,keywords,True,True
+unseen_089,business_emails,Request,General Administration,"unseen (labels not reviewed)",Customer Service,0.4174,model,False,False
+4,real_world,Complaint,Finance,real_world,Finance,1.0,keywords,True,True
+5,real_world,Complaint,Customer Service,real_world,IT & Technical Support,0.6509,model,False,True
+6,real_world,Complaint,Customer Service,real_world,Customer Service,0.5705,model,True,False
+13,real_world,Request,IT & Technical Support,real_world,IT & Technical Support,1.0,keywords,True,True
+14,real_world,Request,Human Resources,real_world,Human Resources,1.0,hr_rule,True,True
+15,real_world,Request,Finance,real_world,Finance,1.0,keywords,True,True

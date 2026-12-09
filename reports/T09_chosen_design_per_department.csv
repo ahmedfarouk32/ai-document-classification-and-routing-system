@@ -1,0 +1,25 @@
+department,precision,recall,f1,support,set
+Customer Service,0.9314,0.8559,0.892,222,val
+Finance,0.9631,0.9567,0.9599,600,val
+General Administration,0.9537,0.9815,0.9674,378,val
+Human Resources,0.9868,0.9947,0.9907,376,val
+IT & Technical Support,0.9419,0.9766,0.9589,299,val
+Legal,0.9973,0.9893,0.9933,375,val
+Customer Service,0.916,0.8617,0.888,253,test
+Finance,0.9703,0.9603,0.9653,579,test
+General Administration,0.9518,0.9894,0.9702,379,test
+Human Resources,0.9894,0.9973,0.9934,375,test
+IT & Technical Support,0.9327,0.9585,0.9454,289,test
+Legal,0.9973,0.984,0.9906,375,test
+Customer Service,0.9333,0.7368,0.8235,38,unseen
+Finance,0.9474,0.973,0.96,37,unseen
+General Administration,0.8974,0.7778,0.8333,45,unseen
+Human Resources,1.0,1.0,1.0,29,unseen
+IT & Technical Support,0.0,0.0,0.0,0,unseen
+Legal,1.0,1.0,1.0,30,unseen
+Customer Service,1.0,0.5,0.6667,2,real_world
+Finance,1.0,1.0,1.0,5,real_world
+General Administration,1.0,1.0,1.0,3,real_world
+Human Resources,1.0,1.0,1.0,4,real_world
+IT & Technical Support,0.5,1.0,0.6667,1,real_world
+Legal,1.0,1.0,1.0,3,real_world

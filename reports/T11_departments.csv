@@ -1,0 +1,5 @@
+set,n,accuracy_without_review,auto_share,accuracy_auto,errors_auto,errors_sent_to_review,model_routed,model_ece
+val,750,0.912,0.7667,0.9583,24,42,568,0.2017
+test,750,0.9067,0.7973,0.9615,23,47,591,0.1717
+"unseen (labels not reviewed)",60,0.7,0.6667,0.75,10,8,53,0.0762
+real_world,6,0.8333,0.8333,0.8,1,0,2,0.5402

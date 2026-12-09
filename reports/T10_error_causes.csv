@@ -1,0 +1,51 @@
+set,doc_id,cause,note
+unseen_full,unseen_034,overlap,'I cannot get my virtual card to work': reports a problem and implicitly asks for help
+unseen_full,unseen_038,overlap,"'I need help getting the virtual card to work': worded as a request, labelled Complaint"
+unseen_full,unseen_040,overlap,'I need to find out why my transfer didn't get there': a problem phrased as a question
+unseen_full,unseen_057,overlap,"card not received + 'how can we resolve this?': labelled Request, reads as a complaint too"
+unseen_full,unseen_072,overlap,"praises the product, reports a crack, asks for a replacement part"
+unseen_full,unseen_069,new_style,"long product review; the complaint is told as a story, no 'I want' or 'please' - no training complaint looks like a review"
+unseen_full,unseen_078,new_style,formal generated email asking for a meeting; model unsure (0.67): polite business email style is learned as Correspondence
+unseen_full,unseen_081,new_style,formal generated email asking for a training session; model at 0.51
+unseen_full,unseen_088,new_style,formal generated email asking for a meeting; model at 0.67
+unseen_full,unseen_096,new_style,project update email that also proposes actions; model at 0.51
+unseen_full,unseen_100,new_style,supply chain update that 'proposes an action plan'; model at 0.50
+unseen_full,unseen_102,new_style,update email with 'I would like to propose' recommendations; model at 0.50
+real_world,8,new_style,"short invoice written as a message ('Please transfer 45,000 EGP'); training invoices are OCR receipts"
+real_world,9,new_style,"payment reminder for an invoice ('Kindly process payment'); asks for payment, so read as a request"
+test,564,overlap,defective product + 'I kindly request an exchange'
+test,1388,overlap,12-word start of a ticket: 'encountering difficulties when trying to access'
+test,6453,overlap,"subject says 'Problem: Request for Assistance', body reports a malfunction"
+test,6537,overlap,"'I am not happy with your work, I need help making' - cut mid-sentence"
+test,9389,overlap,'Immediate Attention Needed: Malfunctioning iMac' labelled Request
+test,11634,overlap,"reports Zoom connection issues, labelled Request"
+test,13707,overlap,'technical error ... I urgently seek your assistance' labelled Request
+test,9832,doubtful_label,'Request for IT System Optimization and Troubleshooting' labelled Complaint (ticket type field)
+test,11621,doubtful_label,"asks for social media campaign recommendations; nothing is complained about, labelled Complaint"
+test,12556,doubtful_label,asks about consultation process and response times; labelled Complaint
+test,1772,doubtful_label,"Enron email asking IT to create a calendar folder: a request, labelled Correspondence because every Enron email is"
+test,4363,doubtful_label,"Enron memo 'PLEASE MAKE SURE YOU ARE COMPLETELY PACKED BY 3:00 PM': an instruction, labelled Correspondence by source"
+test,5918,doubtful_label,"Enron email disputing a camp deposit amount: complaint-like content, labelled Correspondence by source"
+test,6930,doubtful_label,"Clinton email 'Request ... Can you track down and email to me?': a request, labelled Correspondence by source"
+test,7747,doubtful_label,"same Clinton email as 6930, shorter piece"
+test,13521,doubtful_label,"'Can you talk today?': asks for a call, labelled Correspondence by source"
+test,14125,doubtful_label,"'Can you see if maybe TK can come at 3:00?': a request, labelled Correspondence by source"
+test,9417,doubtful_label,"Clinton email whose text is an OCR'd traffic ticket attachment; the content is a bill, the label is the source"
+test,1248,uninformative_piece,"60-word slice of a synthetic contract's scope section, reads like a job description"
+test,4120,uninformative_piece,"slice of a contract's work plan (market study, financial model) - no contract wording"
+test,7230,uninformative_piece,slice of a contract's duties list ('Lead client projects ...') - reads like a job ad
+test,9928,uninformative_piece,slice of a contract that is only a markdown SLA table
+test,1384,uninformative_piece,slice of a CUAD contract that is only a product list
+test,8481,uninformative_piece,slice of a resume that is only a list of publications
+test,1850,uninformative_piece,"footer of a restaurant receipt (survey and contest text), no amounts"
+test,12771,uninformative_piece,receipt piece with signature and return-policy text ('if you are not satisfied')
+test,9072,uninformative_piece,closing paragraph of a ticket ('Please advise on the next steps'); the problem was in an earlier piece
+test,1421,uninformative_piece,16-word cut fragment of a Clinton email ending in 'Can we send'
+test,2878,uninformative_piece,15-word fragment 'I will send you the latest draft of the speech and'
+test,13658,uninformative_piece,10-word fragment 'Thx so much for your quick and thorough followup. I'm'
+test,14817,uninformative_piece,13-word fragment 'This is a good idea but I'd like to discuss w you. Can'
+test,9732,uninformative_piece,8-word fragment 'I turned my computer completely off and back'
+test,8413,uninformative_piece,5 words with a typo: 'unsubscribe to your company newspetter'
+test,8528,broken_text,"anonymised CFPB text with the content removed: 'Address : , , Phone : ( ) Unified Portfolio Servicing LLC'"
+test,2821,broken_text,"CFPB text with words run together by redaction ('ratesthis', 'receiveagent')"
+test,5027,broken_text,"LLM chatter left in a synthetic contract ('Okay, I understand the context...')"

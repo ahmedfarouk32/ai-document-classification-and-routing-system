@@ -1,0 +1,28 @@
+# {team} is the original team data folder (big files, not copied here).
+# {local} is data/raw inside this project.
+paths:
+  team: ../data_and_text_extraction_module/data_and_text_extraction_module/document-classifier/data/real/raw
+  local: data/raw
+out_dir: data/processed
+seed: 42
+
+sources:
+  resume: "{team}/resume/archive/Resume/Resume.csv"
+  cover_letters: "{local}/cover_letters"
+  cfpb: "{team}/complaints/consumer_complaints.csv"   # optional until downloaded
+  tickets: "{team}/support_tickets/archive (4)"
+  bitext: "{local}/bitext/train.parquet"
+  enron: "{team}/enron/archive (5)/emails.csv"
+  clinton: "{local}/clinton_emails"
+  cuad: "{team}/cuad/CUAD_v1.json"
+  contracts_syn: "{local}/contracts_syn/contracts.parquet"
+  invoices: "{team}/company_documents/archive (3)/CompanyDocuments/invoices"
+  invoices_ocr: "{local}/invoices_ocr"
+
+per_class: 2500
+window: 60          # max words per sample
+min_words: 5
+max_chunks: 4       # max samples taken from one document
+short_share: 0.4    # share of samples that are a short cut from the start of a document, same in every class
+short_range: [8, 30]
+split: [0.7, 0.15, 0.15]

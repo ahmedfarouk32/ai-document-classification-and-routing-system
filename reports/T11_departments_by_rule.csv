@@ -1,0 +1,12 @@
+set,rule,n,accuracy
+val,model,568,0.8926
+val,keywords,180,0.9833
+val,hr_rule,2,0.0
+test,model,591,0.8832
+test,keywords,158,1.0
+test,hr_rule,1,0.0
+"unseen (labels not reviewed)",model,53,0.6792
+"unseen (labels not reviewed)",keywords,7,0.8571
+real_world,keywords,3,1.0
+real_world,model,2,0.5
+real_world,hr_rule,1,1.0

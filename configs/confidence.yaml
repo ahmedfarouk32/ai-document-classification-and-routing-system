@@ -1,0 +1,28 @@
+# T11: when a document is routed without a person (scripts/calibrate_confidence.py writes this file).
+# Confidence = DeBERTa probabilities with logits divided by `temperature`, averaged over the
+# 60-word pieces. A document goes to review when T08 flags it as out of scope, or when its
+# confidence is below the threshold of its predicted class. 1.01 means always review.
+# Thresholds were picked on the unseen in-scope documents so the routed ones are right
+# at least `target_accuracy` of the time. See reports/T11_CONFIDENCE_NOTE.md.
+model: models/deberta-v3-base
+temperature: 1.7327
+calibration: val
+target_accuracy: 0.95
+floor: 0.5
+thresholds:
+  Application: 0.5
+  Complaint: 0.5
+  Contract: 0.5
+  Correspondence: 0.6661
+  Invoice: 0.5
+  Request: 0.9882
+single_threshold_alternative: 0.5401
+
+# Department step (scripts/calibrate_departments.py): a Complaint or Request whose department
+# comes from the model with confidence below this threshold goes to review.
+department:
+  threshold: 0.573
+  target_accuracy: 0.95
+  floor: 0.5
+  applies_to: Complaint and Request documents routed by the department model (rule
+    == model); table, HR rule and keyword rules have no score

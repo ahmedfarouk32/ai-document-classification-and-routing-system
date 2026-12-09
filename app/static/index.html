@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartDoc</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">SD</span> SmartDoc</div>
+    <nav id="nav">
+      <a href="#upload" data-roles="employee reviewer admin">Upload</a>
+      <a href="#documents" data-roles="employee reviewer admin">Documents</a>
+      <a href="#review" data-roles="reviewer admin">Review queue <span id="review-count" class="badge"></span></a>
+      <a href="#dashboard" data-roles="reviewer admin">Dashboard</a>
+      <a href="#settings" data-roles="admin">Settings</a>
+    </nav>
+    <div class="right">
+      <span id="model-status" class="pill pill-wait">loading models</span>
+      <label class="role">Role
+        <select id="role">
+          <option value="employee">Employee</option>
+          <option value="reviewer">Reviewer</option>
+          <option value="admin">Admin</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="view"></main>
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

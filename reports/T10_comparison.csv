@@ -1,0 +1,14 @@
+model,set,n,macro_f1,macro_f1_low,macro_f1_high,weighted_f1,accuracy,errors
+TF-IDF + SVC (T05),test,2250,0.9582,0.9495,0.9657,0.9582,0.9582,94
+BiLSTM + GloVe (T06),test,2250,0.963,0.9545,0.9703,0.963,0.9631,83
+DeBERTa-v3-base (T07),test,2250,0.984,0.9788,0.9887,0.984,0.984,36
+TF-IDF + SVC (T05),unseen_full,179,0.752,0.6935,0.8021,0.7508,0.7598,43
+BiLSTM + GloVe (T06),unseen_full,179,0.7521,0.6971,0.801,0.7509,0.7542,44
+DeBERTa-v3-base (T07),unseen_full,179,0.9339,0.8974,0.9654,0.9335,0.933,12
+TF-IDF + SVC (T05),unseen_60,179,0.7626,0.705,0.8144,0.7617,0.7709,41
+BiLSTM + GloVe (T06),unseen_60,179,0.7519,0.6941,0.8035,0.751,0.7486,45
+DeBERTa-v3-base (T07),unseen_60,179,0.8831,0.8331,0.9239,0.8828,0.8827,21
+TF-IDF + SVC (T05),real_world,18,0.5714,0.3374,0.7222,0.5714,0.6111,7
+BiLSTM + GloVe (T06),real_world,18,0.7694,0.5,0.9259,0.7694,0.7778,4
+DeBERTa-v3-base (T07),real_world,18,0.875,0.6111,1.0,0.875,0.8889,2
+"TF-IDF + SVC (T05), whole text as one input",unseen_full,179,0.7512,0.6926,0.8045,0.75,0.7598,43

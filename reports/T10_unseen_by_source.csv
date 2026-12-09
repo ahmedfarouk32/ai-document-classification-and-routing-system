@@ -1,0 +1,11 @@
+source,label,tfidf,lstm,deberta
+amazon_reviews,Complaint,2/15,2/15,13/15
+banking77,Complaint,8/15,10/15,12/15
+banking77,Request,5/15,7/15,14/15
+business_emails,Correspondence,7/15,1/15,12/15
+business_emails,Request,11/15,15/15,12/15
+cover_letters_web,Application,14/15,13/15,15/15
+invoice_benchmark,Invoice,30/30,30/30,30/30
+resumes_pdf,Application,14/14,14/14,14/14
+sec_contracts_2022plus,Contract,30/30,30/30,30/30
+ubuntu_announce,Correspondence,15/15,13/15,15/15

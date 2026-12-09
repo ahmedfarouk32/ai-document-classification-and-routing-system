@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Data that is downloaded or generated (see README: Build the data)
+data/raw/
+data/processed/
+data/kaggle/
+data/external/unseen_files/
+
+# Trained models: too big for git (see README: Models)
+models/
+
+# Local experiment tracking
+mlflow.db
+mlruns/
+
+# Demo app runtime data
+app/storage/

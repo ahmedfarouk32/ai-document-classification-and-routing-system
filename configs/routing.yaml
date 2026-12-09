@@ -1,0 +1,45 @@
+# Routing table (T09). Based on T01's routing_table.json (team folder,
+# document-classifier/data/real/processed/routing_table.json).
+#
+# Document types with a fixed department are routed by this table.
+# Complaints and Requests are routed by content: first the Human Resources keyword rule
+# (src/smartdoc/departments.py), then the department model (models/routing/).
+
+departments:
+  - Customer Service
+  - Finance
+  - General Administration
+  - Human Resources
+  - IT & Technical Support
+  - Legal
+
+fixed:
+  Application: Human Resources
+  Contract: Legal
+  Correspondence: General Administration
+  Invoice: Finance
+
+content_routed: [Complaint, Request]
+fallback: Customer Service   # used when the department model is not available
+
+# Labelling guideline used to relabel the support tickets and to label the unseen set.
+guideline:
+  IT & Technical Support: software, systems, login and access, outages, security, integrations,
+    data and analytics tools, devices that malfunction
+  Finance: invoices, billing errors, payments and payment methods, charges, fees, refunds
+  Customer Service: orders, delivery, returns, product quality, card and account questions,
+    pricing information, marketing and brand advice, campaign performance
+  General Administration: internal business matters (meetings, partnerships, scheduling,
+    compliance, documents) and requests with no clear topic
+  Human Resources: employees' leave, payroll, hiring, benefits, staff training, team issues
+
+# Zero-shot department step (no training on our data): an NLI model scores
+# "This text is about {description}." for each department. Descriptions follow the guideline.
+zero_shot:
+  model: MoritzLaurer/deberta-v3-base-zeroshot-v2.0
+  template: "This text is about {}."
+  descriptions:
+    Customer Service: orders, deliveries, returns, product quality, pricing, marketing, or card and account service
+    Finance: invoices, billing, payments, charges, fees or refunds
+    General Administration: internal business matters such as meetings, partnerships, scheduling or compliance
+    IT & Technical Support: software, systems, login, outages, security or other technical problems

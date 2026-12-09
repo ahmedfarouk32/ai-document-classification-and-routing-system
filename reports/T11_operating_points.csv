@@ -1,0 +1,7 @@
+set,n,auto_share,auto_n,accuracy_auto,errors_auto,errors_sent_to_review,accuracy_without_review,rule
+unseen (leave one source out),179,0.6872,123,0.9756,3,9,0.933,per class
+unseen (leave one source out),179,0.9665,173,0.9364,11,1,0.933,one threshold
+test,2250,0.8284,1864,0.9909,17,19,0.984,per class
+test,2250,0.9978,2245,0.9849,34,2,0.984,one threshold
+real_world,18,0.6667,12,1.0,0,2,0.8889,per class
+real_world,18,1.0,18,0.8889,2,0,0.8889,one threshold

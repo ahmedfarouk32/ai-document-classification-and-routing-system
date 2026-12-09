@@ -1,0 +1,15 @@
+label,held_out,rows,accuracy,mistaken_for
+Application,cover_letters,1095,0.8,"Request 89, Correspondence 73"
+Application,resume,1030,0.142,"Correspondence 610, Contract 134"
+Complaint,bitext,534,0.73,"Correspondence 116, Request 23"
+Complaint,cfpb,803,0.049,"Correspondence 579, Request 129"
+Complaint,tickets,788,0.194,"Application 280, Correspondence 238"
+Contract,contracts_syn,995,0.835,"Correspondence 72, Application 44"
+Contract,cuad,1130,0.72,"Correspondence 257, Complaint 25"
+Correspondence,clinton,940,0.773,"Request 75, Complaint 56"
+Correspondence,enron,1185,0.547,"Complaint 171, Contract 136"
+Invoice,company_docs,1151,0.902,Request 113
+Invoice,invoices_ocr,974,0.0,"Correspondence 919, Contract 48"
+Request,bitext,642,0.318,"Correspondence 301, Complaint 129"
+Request,enron,802,0.067,"Correspondence 461, Complaint 142"
+Request,tickets,672,0.144,"Application 383, Correspondence 137"
