@@ -47,7 +47,7 @@ The trained models are not in the repository (DeBERTa alone is 715 MB; GitHub re
 Download `smartdoc_models.zip` (about 740 MB) from the link below and unzip it in this folder, so that `models/deberta-v3-base/`,
 `models/ood/`, `models/routing/`, `models/confidence/`, `models/baseline_tfidf.joblib` and `models/lstm.pt` exist.
 
-Download: _add the link here (GitHub Release or Google Drive)_
+Download: [smartdoc_models.zip](https://github.com/ahmedfarouk32/ai-document-classification-and-routing-system/releases/download/v1.0/smartdoc_models.zip) (release [v1.0](https://github.com/ahmedfarouk32/ai-document-classification-and-routing-system/releases/tag/v1.0))
 
 The zero-shot department model (`MoritzLaurer/deberta-v3-base-zeroshot-v2.0`) downloads from Hugging Face
 on the first run. `models/deberta-v3-large/` is only needed to repeat the base-vs-large comparison.
