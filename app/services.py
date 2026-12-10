@@ -2,7 +2,7 @@
 
 summary, sentiment and duplicates run on every new document and show on its result card;
 search is its own page (/api/search). Each service is connected on its own: if one fails to load,
-its box shows the error and the others still work. Priority and explanation are not built yet.
+its box shows the error and the others still work.
 """
 import sys
 from pathlib import Path

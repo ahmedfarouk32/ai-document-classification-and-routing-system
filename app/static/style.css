@@ -100,7 +100,7 @@ textarea { width: 100%; min-height: 140px; resize: vertical; }
 .bar-row.rest .bar { background: #9dc8f7; }
 
 /* services */
-.services { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.services { display: grid; grid-template-columns: 1fr 2fr; gap: 8px; }
 @media (max-width: 900px) { .services { grid-template-columns: 1fr 1fr; } }
 .service { border: 1px dashed var(--line); border-radius: 8px; padding: 10px; font-size: 12px; color: var(--ink-2); }
 .service b { display: block; color: var(--ink); font-size: 13px; text-transform: capitalize; }

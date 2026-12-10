@@ -10,7 +10,7 @@ It puts together the parts chosen in T07-T11:
   department  routing table, HR and keyword rules, TF-IDF + zero-shot model (models/routing/, T09)
   review      per-class and department thresholds (configs/confidence.yaml, T11)
 
-The other AI services (summary, sentiment, priority, duplicates, explanation) belong to other tasks.
+The AI services (summary, sentiment, duplicates) belong to other tasks.
 They plug in with `register_service(name, fn)`: fn(text, result) returns any JSON value, and it shows
 up under result["services"][name]. A service that is not registered is reported as not connected.
 """
@@ -26,7 +26,7 @@ from smartdoc.ood import doc_outputs
 from smartdoc.routing import ZeroShotDepartments, decide, load_config as load_routing
 
 ROOT = Path(__file__).resolve().parents[2]
-PLANNED_SERVICES = ["summary", "sentiment", "priority", "duplicates", "explanation"]
+PLANNED_SERVICES = ["summary", "sentiment", "duplicates"]
 _services = {}
 
 

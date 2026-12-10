@@ -113,8 +113,7 @@ module). The result card shows how the text was read and the OCR quality score.
 
 `ai_services/` holds the AI services team's work (see its README): summary, sentiment and duplicates run on
 every new document, search has its own page. `app/services.py` connects them when the app starts; if one
-fails to load, only its box shows the error. Priority and explanation are not built yet and show
-"not connected yet".
+fails to load, only its box shows the error.
 
 To connect another service, register a function in `app/services.py`:
 
