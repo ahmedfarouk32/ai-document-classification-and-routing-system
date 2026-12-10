@@ -12,7 +12,7 @@ data/kaggle/
 data/external/unseen_files/
 
 # Trained models: too big for git (see README: Models)
-models/
+/models/
 
 # Local experiment tracking
 mlflow.db

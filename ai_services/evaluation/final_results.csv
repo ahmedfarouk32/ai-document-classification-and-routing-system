@@ -1,0 +1,5 @@
+feature,method,test_samples,accuracy,macro_f1,accuracy_rating,usefulness_rating,compression_rate,precision_at_5,hard_test_accuracy,new_test_accuracy,average_latency,evaluation_status
+summarization,word2vec + tf-idf fallback,30,,,4.566666666666666,3.0,40.10028065829286,,,,0.01620305667941769,ratings available - human review required
+sentiment,balanced svm,100,0.61,0.5933430194161934,,,,,,,0.002158613009378314,labels available - human review required
+duplicate,character tf-idf + rules,100,0.89,0.8886526976414617,,,,,0.75,0.875,0.002937298001488671,synthetic pair evaluation completed
+semantic search,bm25 + weighted word2vec,20,,,,,,0.33,,,0.02333282997715287,judgments available - human review required

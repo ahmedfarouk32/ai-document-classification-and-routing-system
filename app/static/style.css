@@ -131,3 +131,8 @@ td .preview { color: var(--ink-2); font-size: 12px; max-width: 420px; overflow: 
 .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid #c9d8ec; border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; vertical-align: -2px; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .ocr-low { color: var(--bad); }
+.service.wide { grid-column: 1 / -1; }
+.service-text { color: var(--ink); line-height: 1.5; }
+.dup { margin-top: 6px; color: var(--ink); }
+.dup .muted { font-size: 11px; }
+.hit { margin-bottom: 8px; }

@@ -65,8 +65,8 @@ function resultCard(r, doc = null) {
   const guess = oos ? ' style="color:var(--ink-2)"' : "";
   const th = r.type_threshold;
   const services = Object.entries(r.services || {}).map(([name, s]) => `
-    <div class="service ${s.status === "ok" ? "ok" : ""}"><b>${esc(name)}</b>
-      ${s.status === "ok" ? esc(typeof s.value === "object" ? JSON.stringify(s.value) : s.value)
+    <div class="service ${s.status === "ok" ? "ok" : ""} ${name === "summary" ? "wide" : ""}"><b>${esc(name)}</b>
+      ${s.status === "ok" ? serviceValue(name, s.value)
         : s.status === "error" ? "error: " + esc(s.error) : "not connected yet"}</div>`).join("");
   const final = doc && doc.status === "Done" ? `<div class="decision" style="background:var(--accent-soft);color:var(--accent)"><span class="icon">&#10003;</span>
     <div>Reviewed: ${doc.doc_type === META.out_of_scope ? "<b>out of scope</b>, not routed to any department"
@@ -115,6 +115,37 @@ function extractionLine(x) {
   const q = x.ocr_quality_score, warn = q < 0.7;
   return `<div class="small" style="margin-top:4px">read with ${esc(label)}, ${x.pages} page(s) &middot; OCR quality
     <strong class="${warn ? "ocr-low" : ""}">${pct(q)}</strong>${warn ? " (low: the text may have reading errors)" : ""}</div>`;
+}
+
+const SENTIMENT = { negative: "pill-bad", positive: "pill-ok", neutral: "pill-wait" };
+function serviceValue(name, v) {
+  if (name === "sentiment") return `<span class="pill ${SENTIMENT[v] || "pill-wait"}">${esc(v)}</span>`;
+  if (name === "duplicates") return !v.length ? "no near-duplicate in the reference set"
+    : v.map((d) => `<div class="dup">${esc(d.doc_id)} &middot; ${esc(d.label)} &middot; similarity ${pct(d.score)}<div class="muted">${esc(d.snippet)}</div></div>`).join("");
+  return `<div class="service-text">${esc(typeof v === "object" ? JSON.stringify(v) : v)}</div>`;
+}
+
+async function pageSearch() {
+  view.innerHTML = `
+    <div class="page-head"><div><h1>Search</h1>
+      <div class="muted">Search the document archive by meaning and keywords (BM25 + word2vec, from the AI services).</div></div></div>
+    <div class="card"><div class="actions" style="margin:0">
+      <input id="q" type="text" placeholder="customer complaint about delayed delivery" style="flex:1">
+      <button id="go" class="primary">Search</button></div></div>
+    <div id="hits"></div>`;
+  const go = async () => {
+    const q = $("#q").value.trim(); if (!q) return;
+    $("#hits").innerHTML = `<div class="card muted"><span class="spinner"></span> searching...</div>`;
+    try {
+      const r = await api(`/api/search?q=${encodeURIComponent(q)}&k=10`);
+      $("#hits").innerHTML = !r.results.length ? `<div class="card empty">No match.</div>`
+        : `<div class="muted small" style="margin:8px 2px">Top ${r.results.length} of ${r.archive_size.toLocaleString()} archive documents</div>`
+          + r.results.map((h) => `<div class="card hit"><div><b>${esc(h.label)}</b> <span class="muted small">#${esc(h.doc_id)} &middot; score ${h.score.toFixed(2)}</span></div>
+             <div class="small">${esc(h.snippet)}...</div></div>`).join("");
+    } catch (e) { $("#hits").innerHTML = `<div class="card empty">${esc(e.message)}</div>`; }
+  };
+  $("#go").onclick = go; $("#q").onkeydown = (e) => { if (e.key === "Enter") go(); };
+  $("#q").focus();
 }
 
 // ---------- pages ----------
@@ -274,7 +305,7 @@ async function pageSettings() {
 
 async function render() {
   const [page, id] = (location.hash.slice(1) || "upload").split("/");
-  const allowed = { upload: "employee reviewer admin", documents: "employee reviewer admin", doc: "employee reviewer admin",
+  const allowed = { upload: "employee reviewer admin", documents: "employee reviewer admin", search: "employee reviewer admin", doc: "employee reviewer admin",
                     review: "reviewer admin", dashboard: "reviewer admin", settings: "admin" };
   document.querySelectorAll("#nav a").forEach((a) => {
     a.classList.toggle("active", a.getAttribute("href") === "#" + page);
@@ -286,6 +317,7 @@ async function render() {
     if (page === "upload") await pageUpload();
     else if (page === "documents") await pageDocuments(false);
     else if (page === "review") await pageDocuments(true);
+    else if (page === "search") await pageSearch();
     else if (page === "doc") await pageDoc(id);
     else if (page === "dashboard") await pageDashboard();
     else if (page === "settings") await pageSettings();

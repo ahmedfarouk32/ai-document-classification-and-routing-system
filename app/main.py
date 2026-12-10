@@ -26,6 +26,7 @@ ROOT = APP_DIR.parent
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(APP_DIR))
 import db  # noqa: E402
+import services  # noqa: E402
 from smartdoc.confidence import load_config as load_confidence  # noqa: E402
 from smartdoc.pipeline import PLANNED_SERVICES  # noqa: E402
 from smartdoc.routing import load_config as load_routing  # noqa: E402
@@ -41,7 +42,9 @@ OUT_OF_SCOPE, NOT_ROUTED = "Out of scope", "Not routed"   # reviewer's answer fo
 def load_pipeline():
     try:
         from smartdoc.pipeline import Pipeline
-        state["pipeline"] = Pipeline(ROOT)
+        pipeline = Pipeline(ROOT)
+        services.connect_all()          # team's AI services (ai_services/), before the first document
+        state["pipeline"] = pipeline
     except Exception as e:  # shown on the page
         state["error"] = repr(e)
 
@@ -88,7 +91,17 @@ def extract_text(name, data):
 
 @app.get("/api/health")
 def health():
-    return {"ready": state["pipeline"] is not None, "error": state["error"]}
+    return {"ready": state["pipeline"] is not None, "error": state["error"], "services": services.status}
+
+
+@app.get("/api/search")
+def search(q: str, k: int = 5):
+    if not q.strip():
+        raise HTTPException(400, "Type something to search for.")
+    try:
+        return {"results": services.search(q, top_k=max(1, min(k, 20))), "archive_size": services._search.get("size")}
+    except RuntimeError as e:
+        raise HTTPException(503, str(e))
 
 
 @app.get("/api/meta")

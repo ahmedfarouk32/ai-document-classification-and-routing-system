@@ -21,6 +21,8 @@ department                               T09: src/smartdoc/routing.py, departmen
 confident enough?                        T11: src/smartdoc/confidence.py, configs/confidence.yaml
    |-- yes -> routed automatically
    `-- no  -> needs review (with the reason)
+   +
+AI services: summary, sentiment, duplicates, search      ai_services/ (connected by app/services.py)
 ```
 
 `src/smartdoc/pipeline.py` runs all of it in one call: `Pipeline().analyze(text)`.
@@ -94,7 +96,8 @@ The models load in the background (the header shows "loading models", then "mode
 Choose a role at the top right (or open `/?role=admin`):
 
 - **Employee**: upload a PDF / Word / text file, a scanned PDF or a photo of a page, or paste text, and
-  see the result: type, confidence, department, in scope or not, and whether a person must check it and why.
+  see the result: type, confidence, department, in scope or not, whether a person must check it and why,
+  and the AI services (summary, sentiment, near-duplicates). The Search page searches the document archive.
 - **Reviewer**: also the review queue and the dashboard. Accept the model's answer or correct the type /
   department; the history keeps every step.
 - **Admin**: also loads the team's 24 demo documents, deletes documents, sees the thresholds and routing
@@ -106,10 +109,14 @@ first run; delete the folder to start empty), `app/static/` (the page).
 Text extraction and OCR are T04's (`src/smartdoc/text_extraction.py`, copied unchanged from the extraction
 module). The result card shows how the text was read and the OCR quality score.
 
-### Adding an AI service (summary, sentiment, priority, duplicates, explanation)
+### AI services
 
-The result card already has a box for each, showing "not connected yet". To connect one, register a
-function before the app starts, for example after the imports in `app/main.py`:
+`ai_services/` holds the AI services team's work (see its README): summary, sentiment and duplicates run on
+every new document, search has its own page. `app/services.py` connects them when the app starts; if one
+fails to load, only its box shows the error. Priority and explanation are not built yet and show
+"not connected yet".
+
+To connect another service, register a function in `app/services.py`:
 
 ```python
 from smartdoc.pipeline import register_service
@@ -126,7 +133,8 @@ If it raises an error, the box shows the error and the rest of the result is not
 ## Layout
 
 ```
-app/                     demo website (run_app.bat starts it)
+app/                     demo website (run_app.bat starts it); services.py connects the AI services
+ai_services/             summary, sentiment, duplicates and search (AI services team) and their models
 configs/
   routing.yaml           routing table, department guideline, zero-shot descriptions
   confidence.yaml        temperature and thresholds for automatic routing
