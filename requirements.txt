@@ -10,3 +10,7 @@ fastapi>=0.110        # demo app (app/)
 uvicorn>=0.29
 python-multipart>=0.0.9
 transformers>=4.40
+python-docx>=1.0      # T04 text extraction and OCR (src/smartdoc/text_extraction.py)
+rapidocr>=2.0
+onnxruntime>=1.18
+opencv-python-headless>=4.10

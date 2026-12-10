@@ -64,6 +64,7 @@ def main():
 
     out_dir = ROOT / "models" / "ood"
     out_dir.mkdir(parents=True, exist_ok=True)
+    (ROOT / "reports").mkdir(exist_ok=True)
     clf = DocumentClassifier(ROOT / args.model)
     train = pd.read_csv(ROOT / "data" / "processed" / "train.csv")
     val = pd.read_csv(ROOT / "data" / "processed" / "val.csv")

@@ -1,9 +1,0 @@
-set,comparison,macro_f1_diff,low,high,share_not_better
-test,deberta - tfidf,0.0258,0.0176,0.0344,0.0
-test,deberta - lstm,0.021,0.0133,0.0295,0.0
-unseen_full,deberta - tfidf,0.1819,0.1212,0.2497,0.0
-unseen_full,deberta - lstm,0.1819,0.1259,0.2429,0.0
-unseen_60,deberta - tfidf,0.1205,0.0538,0.1886,0.0
-unseen_60,deberta - lstm,0.1312,0.0677,0.1997,0.0
-real_world,deberta - tfidf,0.3036,0.1389,0.4372,0.0005
-real_world,deberta - lstm,0.1056,-0.1101,0.2996,0.1605

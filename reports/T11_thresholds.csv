@@ -1,7 +1,0 @@
-class,threshold,unseen_predicted,unseen_auto,accuracy_auto,errors_predicted_as_class
-Application,0.5,29,29,1.0,0
-Complaint,0.5,26,26,0.9615,1
-Contract,0.5,30,30,1.0,0
-Correspondence,0.6661,31,21,0.9524,4
-Invoice,0.5,30,29,1.0,0
-Request,0.9882,33,1,1.0,7

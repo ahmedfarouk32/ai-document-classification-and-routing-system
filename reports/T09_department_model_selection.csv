@@ -1,6 +1,0 @@
-model,val_macro_f1
-tfidf_lr,0.7415
-tfidf_svc,0.7546
-deberta_lr_C0.01,0.5809
-deberta_lr_C0.1,0.6455
-deberta_lr_C1.0,0.6361

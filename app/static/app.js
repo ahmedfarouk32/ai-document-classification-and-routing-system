@@ -93,7 +93,7 @@ function resultCard(r, doc = null) {
       <div class="card">
         <h3>In scope?</h3>
         <div class="big">${r.out_of_scope ? '<span class="pill pill-bad">Out of scope</span>' : '<span class="pill pill-ok">In scope</span>'}</div>
-        <div class="muted small">out-of-scope score ${r.out_of_scope_score.toFixed(3)} &middot; ${r.words} words, ${r.pieces} piece(s) &middot; ${r.seconds}s</div>
+        <div class="muted small">out-of-scope score ${r.out_of_scope_score.toFixed(3)} &middot; ${r.words} words, ${r.pieces} piece(s) &middot; ${r.seconds}s</div>${extractionLine(r.extraction)}
       </div>
     </div>
     <div class="grid grid-2">
@@ -105,16 +105,28 @@ function resultCard(r, doc = null) {
     <div class="card"><h3>Other AI services</h3><div class="services">${services}</div></div>`;
 }
 
+const EXTRACTION = { digital_txt: "text file", digital_docx: "Word file", digital_pdf: "PDF text layer",
+  pdf_ocr: "OCR (scanned PDF)", hybrid_pdf_ocr: "PDF text + OCR on scanned pages", image_ocr: "OCR (image)",
+  digital_text: "text file", pasted_text: "pasted text" };
+function extractionLine(x) {
+  if (!x) return "";
+  const label = EXTRACTION[x.method] || x.method;
+  if (!x.ocr_used) return `<div class="muted small">read from: ${esc(label)}</div>`;
+  const q = x.ocr_quality_score, warn = q < 0.7;
+  return `<div class="small" style="margin-top:4px">read with ${esc(label)}, ${x.pages} page(s) &middot; OCR quality
+    <strong class="${warn ? "ocr-low" : ""}">${pct(q)}</strong>${warn ? " (low: the text may have reading errors)" : ""}</div>`;
+}
+
 // ---------- pages ----------
 
 async function pageUpload() {
   view.innerHTML = `
     <div class="page-head"><div><h1>Upload a document</h1>
-      <div class="muted">PDF with text, Word, or plain text. The system finds its type and department, and decides whether a person should check it.</div></div>
+      <div class="muted">PDF, Word, plain text, or a scanned page / photo (OCR). The system finds its type and department, and decides whether a person should check it.</div></div>
       ${role() === "admin" ? `<button id="demo">Load 24 demo documents</button>` : ""}</div>
     <div class="card">
-      <div id="drop" class="drop"><strong>Drop a file here</strong> or click to choose<div class="muted small">.pdf .docx .txt .eml</div></div>
-      <input id="file" type="file" class="hidden" accept=".pdf,.docx,.txt,.md,.eml,.csv,.html">
+      <div id="drop" class="drop"><strong>Drop a file here</strong> or click to choose<div class="muted small">.pdf .docx .txt .eml, or a scan / photo (.png .jpg .tif): read with OCR</div></div>
+      <input id="file" type="file" class="hidden" accept=".pdf,.docx,.txt,.md,.eml,.csv,.html,.png,.jpg,.jpeg,.tif,.tiff,.bmp,.webp">
       <div class="or">or paste the text</div>
       <textarea id="text" placeholder="Dear Sir, I was charged twice for my subscription..."></textarea>
       <div class="actions"><button id="go" class="primary">Analyze</button><span id="busy" class="muted hidden"><span class="spinner"></span> analyzing...</span></div>

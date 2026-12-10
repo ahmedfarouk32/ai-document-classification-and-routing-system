@@ -1,9 +1,0 @@
-held_out_source,model,n,departments,accuracy,macro_f1
-bitext,tfidf,554,Customer Service/Finance,0.2437,0.3831
-bitext,deberta,554,Customer Service/Finance,0.1643,0.236
-cfpb,tfidf,288,Customer Service/Finance,0.2083,0.3145
-cfpb,deberta,288,Customer Service/Finance,0.375,0.4163
-tickets,tfidf,651,Customer Service/Finance/General Administration/IT & Technical Support,0.1075,0.0971
-tickets,deberta,651,Customer Service/Finance/General Administration/IT & Technical Support,0.0538,0.0561
-enron,tfidf,6,General Administration,0.0,0.0
-enron,deberta,6,General Administration,0.5,0.6667

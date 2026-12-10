@@ -2,9 +2,9 @@
 
     python scripts/train_routing.py [--model models/deberta-v3-base] [--no-mlflow]
 
-Department labels: data/processed, with the Complaint / Request departments of tickets, Bitext and
-CFPB replaced by one shared definition (data/labels/departments_unified.csv, made by
-scripts/relabel_departments.py). Human Resources is decided by a keyword rule, not by the model.
+Department labels: data/processed. The Complaint / Request departments of tickets, Bitext and CFPB
+follow one shared definition (the guideline in configs/routing.yaml); the source metadata labels were
+replaced. Human Resources is decided by a keyword rule, not by the model.
 
 1) Department models for Complaints and Requests (4 classes):
      tfidf   TF-IDF + logistic regression / calibrated linear SVC (T05 recipe), picked on validation
@@ -58,13 +58,10 @@ TFIDF = dict(ngram_range=(1, 2), sublinear_tf=True, max_features=25000, min_df=2
 
 
 def load_splits():
-    relabel = pd.read_csv(ROOT / "data" / "labels" / "departments_unified.csv")
-    new = dict(zip(relabel["group_id"], relabel["new_department"]))
     out = {}
     for s in ["train", "val", "test"]:
         df = pd.read_csv(ROOT / "data" / "processed" / f"{s}.csv")
-        df["dept"] = [new.get(g, d) if lab in CR else d
-                      for g, d, lab in zip(df["group_id"], df["department"], df["label"])]
+        df["dept"] = df["department"]
         df["text_classical"] = df["text_classical"].fillna("")
         for c in ["dept", "label", "source"]:  # plain object arrays (pandas 3 uses Arrow strings)
             df[c] = df[c].astype(object)
@@ -106,6 +103,7 @@ def main():
     out_dir = ROOT / "models" / "routing"
     out_dir.mkdir(parents=True, exist_ok=True)
     rep = ROOT / "reports"
+    rep.mkdir(exist_ok=True)
 
     data = load_splits()
     ev = load_eval(config)
@@ -324,7 +322,7 @@ def main():
         mlflow.set_experiment("T09-routing")
         with mlflow.start_run(run_name="routing-designs"):
             mlflow.log_params({"model_dir": args.model, "tfidf_model": best_tfidf, "deberta_model": best_deb,
-                               "ticket_labels": "data/labels/ticket_departments.csv"})
+                               "department_labels": "data/processed (department column)"})
             for r in results:
                 mlflow.log_metrics({f"{r['model']}.{k}": v for k, v in r.items() if isinstance(v, float)})
             mlflow.log_param("chosen_design", chosen)

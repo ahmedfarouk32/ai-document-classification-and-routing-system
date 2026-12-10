@@ -10,12 +10,13 @@ import csv
 import io
 import re
 import sys
+import tempfile
 import threading
-import zipfile
 from collections import Counter
 from pathlib import Path
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
@@ -28,6 +29,7 @@ import db  # noqa: E402
 from smartdoc.confidence import load_config as load_confidence  # noqa: E402
 from smartdoc.pipeline import PLANNED_SERVICES  # noqa: E402
 from smartdoc.routing import load_config as load_routing  # noqa: E402
+from smartdoc.text_extraction import IMAGE_EXTS, ExtractionError, extract_document  # noqa: E402
 
 app = FastAPI(title="SmartDoc demo")
 con = db.connect()
@@ -57,28 +59,29 @@ def analyze(text):
 
 
 # ---------- text extraction ----------
+# .txt, .pdf, .docx and images go through T04's extractor (src/smartdoc/text_extraction.py):
+# digital text first, RapidOCR (denoise + deskew) for scanned pages and images.
+T04_EXTS = {".txt", ".pdf", ".docx"} | IMAGE_EXTS
+DIGITAL = {"method": "digital_text", "ocr_used": False, "ocr_quality_score": 1.0, "pages": 1}
+
 
 def extract_text(name, data):
+    """Return (text, extraction info)."""
     ext = Path(name).suffix.lower()
-    if ext in (".txt", ".md", ".csv", ".eml", ".json", ".html", ".htm"):
+    if ext in (".md", ".csv", ".eml", ".json", ".html", ".htm"):
         text = data.decode("utf-8", errors="ignore")
-        return re.sub(r"<[^>]+>", " ", text) if ext in (".html", ".htm") else text
-    if ext == ".pdf":
-        import pymupdf
-        with pymupdf.open(stream=data, filetype="pdf") as pdf:
-            text = "\n".join(page.get_text() for page in pdf)
-        if not text.strip():
-            raise HTTPException(422, "This PDF has no text layer (scanned image). OCR is not connected yet.")
-        return text
-    if ext == ".docx":
-        with zipfile.ZipFile(io.BytesIO(data)) as z:
-            xml = z.read("word/document.xml").decode("utf-8", errors="ignore")
-        xml = re.sub(r"</w:p>", "\n", xml)
-        return re.sub(r"<[^>]+>", "", xml)
-    if ext in (".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp"):
-        raise HTTPException(422, "Images need OCR, which is not connected yet. Upload a PDF with text, "
-                                 "a Word file or plain text.")
-    raise HTTPException(415, f"Unsupported file type: {ext or 'no extension'}")
+        return (re.sub(r"<[^>]+>", " ", text) if ext in (".html", ".htm") else text), dict(DIGITAL)
+    if ext not in T04_EXTS:
+        raise HTTPException(415, f"Unsupported file type: {ext or 'no extension'}")
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / (Path(name).name or f"upload{ext}")
+        path.write_bytes(data)
+        try:
+            out = extract_document(path)
+        except ExtractionError as e:
+            raise HTTPException(422, str(e))
+    text = out.pop("text")
+    return text, out
 
 
 # ---------- API ----------
@@ -102,15 +105,16 @@ def meta():
 @app.post("/api/documents")
 async def create_document(file: UploadFile | None = File(None), text: str = Form(""), user: str = Form("employee")):
     if file is not None and file.filename:
-        content = extract_text(file.filename, await file.read())
+        content, extraction = await run_in_threadpool(extract_text, file.filename, await file.read())
         name, origin = file.filename, "upload"
     elif text.strip():
-        content, name, origin = text, None, "paste"
+        content, name, origin, extraction = text, None, "paste", dict(DIGITAL, method="pasted_text")
     else:
         raise HTTPException(400, "Send a file or some text.")
     if len(content.split()) < 3:
         raise HTTPException(422, "The document has almost no text.")
-    result = analyze(content)
+    result = await run_in_threadpool(analyze, content)
+    result["extraction"] = extraction
     doc_id = db.insert_document(con, name, origin, user, content, result)
     return get_document(doc_id)
 

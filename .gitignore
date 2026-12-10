@@ -6,7 +6,8 @@ __pycache__/
 
 # Data that is downloaded or generated (see README: Build the data)
 data/raw/
-data/processed/
+data/processed/embeddings.npz
+data/processed/report.json
 data/kaggle/
 data/external/unseen_files/
 
