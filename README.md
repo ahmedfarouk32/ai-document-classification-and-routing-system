@@ -3,6 +3,7 @@
 Classifies a document into one of six types (Application, Complaint, Contract, Correspondence,
 Invoice, Request), detects documents that are none of them, routes it to a department, and decides
 whether it can be routed automatically or a person must check it. A demo web app puts it all together.
+DEMO LINK: https://drive.google.com/file/d/1aRpxzlulbjIn07hlh8wy4Daw07wIVcjJ/view?usp=sharing
 
 ## How it fits together
 
